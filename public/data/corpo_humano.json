@@ -1,0 +1,26 @@
+{
+  "categoria": "corpo_humano",
+  "nome": "Corpo Humano",
+  "pares": [
+    { "id": "corpo_001", "carta_a": { "tipo": "texto", "valor": "Coração" }, "carta_b": { "tipo": "texto", "valor": "Bombeia o sangue para todo o corpo" }, "ficha_tecnica": { "sistema": "Circulatório", "funcao": "Bombear sangue" } },
+    { "id": "corpo_002", "carta_a": { "tipo": "texto", "valor": "Pulmões" }, "carta_b": { "tipo": "texto", "valor": "Realizam as trocas de oxigênio e gás carbônico" }, "ficha_tecnica": { "sistema": "Respiratório", "funcao": "Trocas gasosas" } },
+    { "id": "corpo_003", "carta_a": { "tipo": "texto", "valor": "Fígado" }, "carta_b": { "tipo": "texto", "valor": "Filtra toxinas do sangue e produz bile" }, "ficha_tecnica": { "sistema": "Digestório", "funcao": "Filtragem e produção de bile" } },
+    { "id": "corpo_004", "carta_a": { "tipo": "texto", "valor": "Rins" }, "carta_b": { "tipo": "texto", "valor": "Filtram o sangue e produzem urina" }, "ficha_tecnica": { "sistema": "Urinário", "funcao": "Filtragem do sangue" } },
+    { "id": "corpo_005", "carta_a": { "tipo": "texto", "valor": "Cérebro" }, "carta_b": { "tipo": "texto", "valor": "Controla pensamentos, movimentos e sensações" }, "ficha_tecnica": { "sistema": "Nervoso", "funcao": "Controle central do corpo" } },
+    { "id": "corpo_006", "carta_a": { "tipo": "texto", "valor": "Estômago" }, "carta_b": { "tipo": "texto", "valor": "Digere alimentos com ácidos e enzimas" }, "ficha_tecnica": { "sistema": "Digestório", "funcao": "Digestão química" } },
+    { "id": "corpo_007", "carta_a": { "tipo": "texto", "valor": "Intestino Delgado" }, "carta_b": { "tipo": "texto", "valor": "Absorve os nutrientes dos alimentos digeridos" }, "ficha_tecnica": { "sistema": "Digestório", "funcao": "Absorção de nutrientes" } },
+    { "id": "corpo_008", "carta_a": { "tipo": "texto", "valor": "Pele" }, "carta_b": { "tipo": "texto", "valor": "Protege o corpo e ajuda a regular a temperatura" }, "ficha_tecnica": { "sistema": "Tegumentar", "funcao": "Proteção e termorregulação" } },
+    { "id": "corpo_009", "carta_a": { "tipo": "texto", "valor": "Fêmur" }, "carta_b": { "tipo": "texto", "valor": "É o maior osso do corpo e sustenta o peso ao andar" }, "ficha_tecnica": { "sistema": "Esquelético", "funcao": "Sustentação da coxa" } },
+    { "id": "corpo_010", "carta_a": { "tipo": "texto", "valor": "Crânio" }, "carta_b": { "tipo": "texto", "valor": "Protege o cérebro contra impactos" }, "ficha_tecnica": { "sistema": "Esquelético", "funcao": "Proteção do cérebro" } },
+    { "id": "corpo_011", "carta_a": { "tipo": "texto", "valor": "Costelas" }, "carta_b": { "tipo": "texto", "valor": "Formam uma caixa que protege coração e pulmões" }, "ficha_tecnica": { "sistema": "Esquelético", "funcao": "Proteção torácica" } },
+    { "id": "corpo_012", "carta_a": { "tipo": "texto", "valor": "Coluna Vertebral" }, "carta_b": { "tipo": "texto", "valor": "Sustenta o tronco e protege a medula espinhal" }, "ficha_tecnica": { "sistema": "Esquelético", "funcao": "Sustentação e proteção da medula" } },
+    { "id": "corpo_013", "carta_a": { "tipo": "texto", "valor": "Bíceps" }, "carta_b": { "tipo": "texto", "valor": "Músculo responsável por flexionar o cotovelo" }, "ficha_tecnica": { "sistema": "Muscular", "funcao": "Flexão do braço" } },
+    { "id": "corpo_014", "carta_a": { "tipo": "texto", "valor": "Bexiga" }, "carta_b": { "tipo": "texto", "valor": "Armazena a urina produzida pelos rins" }, "ficha_tecnica": { "sistema": "Urinário", "funcao": "Armazenamento de urina" } },
+    { "id": "corpo_015", "carta_a": { "tipo": "texto", "valor": "Pâncreas" }, "carta_b": { "tipo": "texto", "valor": "Produz insulina e enzimas digestivas" }, "ficha_tecnica": { "sistema": "Endócrino", "funcao": "Produção de insulina" } },
+    { "id": "corpo_016", "carta_a": { "tipo": "texto", "valor": "Baço" }, "carta_b": { "tipo": "texto", "valor": "Filtra o sangue e ajuda a combater infecções" }, "ficha_tecnica": { "sistema": "Circulatório", "funcao": "Filtragem e defesa" } },
+    { "id": "corpo_017", "carta_a": { "tipo": "texto", "valor": "Traqueia" }, "carta_b": { "tipo": "texto", "valor": "Conduz o ar até os pulmões" }, "ficha_tecnica": { "sistema": "Respiratório", "funcao": "Condução de ar" } },
+    { "id": "corpo_018", "carta_a": { "tipo": "texto", "valor": "Esôfago" }, "carta_b": { "tipo": "texto", "valor": "Conduz o alimento da boca até o estômago" }, "ficha_tecnica": { "sistema": "Digestório", "funcao": "Condução do alimento" } },
+    { "id": "corpo_019", "carta_a": { "tipo": "texto", "valor": "Tireoide" }, "carta_b": { "tipo": "texto", "valor": "Regula o metabolismo do corpo" }, "ficha_tecnica": { "sistema": "Endócrino", "funcao": "Regulação do metabolismo" } },
+    { "id": "corpo_020", "carta_a": { "tipo": "texto", "valor": "Olhos" }, "carta_b": { "tipo": "texto", "valor": "Captam luz e permitem a visão" }, "ficha_tecnica": { "sistema": "Nervoso", "funcao": "Visão" } }
+  ]
+}

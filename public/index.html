@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Jogo da Memória — Trunfo do Conhecimento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <h1>🧠 Trunfo do Conhecimento</h1>
+    <p class="subtitulo">Jogo da memória com fichas técnicas de verdade</p>
+
+    <!-- MENU -->
+    <section id="tela-menu" class="tela">
+      <div class="menu-botoes">
+        <button class="btn-primario" data-acao="ir-jogar">🎮 Jogar</button>
+        <button class="btn-secundario" data-acao="ir-diario">📅 Desafio Diário</button>
+        <button class="btn-secundario" data-acao="ir-ranking">🏆 Ranking</button>
+        <button class="btn-secundario" data-acao="ir-conquistas">🎖️ Conquistas</button>
+        <button class="btn-secundario" data-acao="ir-login">👤 <span id="menu-status-conta">Entrar / Conta</span></button>
+      </div>
+      <p class="aviso">MVP web — dados de fichas técnicas ainda em curadoria.</p>
+    </section>
+
+    <!-- CONTA / LOGIN -->
+    <section id="tela-login" class="tela oculta">
+      <button class="btn-voltar" data-acao="voltar-menu">← Voltar</button>
+      <p class="secao-titulo">Sua conta</p>
+      <p class="aviso" style="margin-top:0;">Jogar não exige login — sua conta serve para manter apelido, conquistas e ranking sincronizados entre aparelhos.</p>
+
+      <div id="login-logado" class="resultado-caixa oculta" style="max-width:480px;">
+        <p id="login-info-conta">Conectado</p>
+        <div class="acao-botoes">
+          <button class="btn-secundario" data-acao="sair-conta">Sair da conta</button>
+        </div>
+      </div>
+
+      <div id="login-opcoes" class="menu-botoes" style="max-width:480px;">
+        <button class="btn-secundario" data-acao="login-google">🔵 Entrar com Google</button>
+
+        <p class="secao-titulo" style="margin-bottom:0;">E-mail e senha</p>
+        <input type="text" id="login-email" placeholder="seuemail@exemplo.com" autocomplete="email" />
+        <input type="password" id="login-senha" placeholder="Senha (mín. 6 caracteres)" autocomplete="current-password" />
+        <div class="grade-tamanhos">
+          <button class="chip" data-acao="login-email-entrar">Entrar</button>
+          <button class="chip" data-acao="login-email-criar">Criar conta</button>
+        </div>
+
+        <p class="secao-titulo" style="margin-bottom:0;">Telefone</p>
+        <input type="text" id="login-telefone" placeholder="+5511999999999 (com DDI)" autocomplete="tel" />
+        <div id="login-telefone-passo1">
+          <button class="btn-secundario" data-acao="login-telefone-enviar">Enviar código por SMS</button>
+        </div>
+        <div id="login-telefone-passo2" class="oculta">
+          <input type="text" id="login-codigo" placeholder="Código recebido por SMS" />
+          <button class="btn-secundario" data-acao="login-telefone-confirmar">Confirmar código</button>
+        </div>
+
+        <p id="login-mensagem" class="aviso"></p>
+      </div>
+
+      <div id="recaptcha-container"></div>
+    </section>
+
+    <!-- CONFIGURAÇÃO DE PARTIDA -->
+    <section id="tela-config" class="tela oculta">
+      <button class="btn-voltar" data-acao="voltar-menu">← Voltar</button>
+
+      <p class="secao-titulo">Escolha o tema</p>
+      <div id="lista-categorias" class="grade-categorias"></div>
+
+      <p class="secao-titulo">Escolha o tamanho da grade</p>
+      <div id="lista-tamanhos" class="grade-tamanhos"></div>
+
+      <p class="secao-titulo">Seu apelido (para o ranking)</p>
+      <input type="text" id="input-apelido" maxlength="20" placeholder="Ex: Jogador123" />
+
+      <div class="menu-botoes" style="margin-top: 24px;">
+        <button class="btn-primario" data-acao="iniciar-partida">Começar partida</button>
+      </div>
+    </section>
+
+    <!-- JOGO -->
+    <section id="tela-jogo" class="tela oculta">
+      <div class="barra-jogo">
+        <div class="estatistica">Tempo<br /><b id="jogo-tempo">0:00</b></div>
+        <div class="estatistica">Erros<br /><b id="jogo-erros">0</b></div>
+        <div class="estatistica">Combo<br /><b id="jogo-combo">0</b></div>
+        <button class="btn-secundario" data-acao="sair-jogo">Sair</button>
+      </div>
+      <div id="grade-cartas" class="grade-cartas"></div>
+      <div id="ficha-toast" class="ficha-toast oculta">
+        <div id="ficha-toast-titulo" class="ficha-toast-titulo"></div>
+        <div id="ficha-toast-campos" class="ficha-toast-campos"></div>
+      </div>
+    </section>
+
+    <!-- RESULTADO -->
+    <section id="tela-resultado" class="tela oculta">
+      <div class="resultado-caixa">
+        <div id="resultado-badge-diario" class="badge-diario oculta">Desafio Diário</div>
+        <p>Pontuação final</p>
+        <div class="resultado-score" id="resultado-score">0</div>
+        <div class="resultado-grid">
+          <div>Tempo<br /><b id="resultado-tempo">0:00</b></div>
+          <div>Erros<br /><b id="resultado-erros">0</b></div>
+        </div>
+        <div id="resultado-recorde" class="aviso"></div>
+      </div>
+      <div class="acao-botoes">
+        <button class="btn-primario" data-acao="compartilhar-resultado">📤 Compartilhar</button>
+        <button class="btn-secundario" data-acao="jogar-novamente">🔁 Jogar novamente</button>
+        <button class="btn-secundario" data-acao="voltar-menu">🏠 Menu</button>
+      </div>
+    </section>
+
+    <!-- RANKING -->
+    <section id="tela-ranking" class="tela oculta">
+      <button class="btn-voltar" data-acao="voltar-menu">← Voltar</button>
+      <p class="secao-titulo">Tema</p>
+      <div id="ranking-categorias" class="grade-categorias"></div>
+      <p class="secao-titulo">Grade</p>
+      <div id="ranking-tamanhos" class="grade-tamanhos"></div>
+
+      <div class="abas">
+        <button id="aba-local" class="ativa" data-acao="aba-ranking-local">Local</button>
+        <button id="aba-global" data-acao="aba-ranking-global">Global</button>
+      </div>
+
+      <ul id="ranking-lista" class="lista-ranking"></ul>
+    </section>
+
+    <!-- CONQUISTAS -->
+    <section id="tela-conquistas" class="tela oculta">
+      <button class="btn-voltar" data-acao="voltar-menu">← Voltar</button>
+      <p class="secao-titulo">Conquistas</p>
+      <div id="lista-conquistas" class="lista-conquistas"></div>
+    </section>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

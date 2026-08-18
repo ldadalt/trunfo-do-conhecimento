@@ -1,0 +1,11 @@
+{
+  "name": "trunfo-do-conhecimento-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MVP web do jogo de memória estilo Super Trunfo — Firebase Hosting + Firestore.",
+  "scripts": {
+    "dev": "npx serve public -l 5000",
+    "deploy": "firebase deploy --only hosting",
+    "deploy:rules": "firebase deploy --only firestore:rules,firestore:indexes"
+  }
+}

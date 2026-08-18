@@ -1,0 +1,35 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /scores/{scoreId} {
+      allow read: if true;
+      allow create: if request.auth != null
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.tema is string
+        && request.resource.data.grid is string
+        && request.resource.data.apelido is string
+        && request.resource.data.apelido.size() <= 20
+        && request.resource.data.erros is int && request.resource.data.erros >= 0
+        && request.resource.data.tempoMs is int && request.resource.data.tempoMs > 0
+        && request.resource.data.score is int && request.resource.data.score >= 0 && request.resource.data.score <= 100000;
+      allow update, delete: if false;
+    }
+
+    match /daily_scores/{scoreId} {
+      allow read: if true;
+      allow create: if request.auth != null
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.date is string
+        && request.resource.data.tema is string
+        && request.resource.data.grid is string
+        && request.resource.data.apelido is string
+        && request.resource.data.apelido.size() <= 20
+        && request.resource.data.erros is int && request.resource.data.erros >= 0
+        && request.resource.data.tempoMs is int && request.resource.data.tempoMs > 0
+        && request.resource.data.score is int && request.resource.data.score >= 0 && request.resource.data.score <= 100000;
+      allow update, delete: if false;
+    }
+  }
+}

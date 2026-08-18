@@ -1,0 +1,25 @@
+# Firebase CLI
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# Node
+node_modules/
+
+# Pipeline de conteúdo: mantém os scripts, ignora saídas pesadas/geradas
+# (as versões finais comprimidas usadas pelo jogo ficam em public/data/)
+Temporario/arte/obras/
+Temporario/arte/download_log.txt
+Temporario/bandeiras/bandeiras/
+Temporario/bandeiras/countries_raw.json
+Temporario/bandeiras/sample_country.txt
+Temporario/bandeiras/sample_pares.txt
+Temporario.rar
+
+# Config redundante (já copiada pra public/js/firebase.js)
+data_config.txt
+
+# OS
+.DS_Store
+Thumbs.db

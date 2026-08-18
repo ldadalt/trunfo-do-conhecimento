@@ -1,0 +1,4006 @@
+{
+  "categoria": "paises_bandeiras",
+  "nome": "Paises e Bandeiras",
+  "pares": [
+    {
+      "id": "pais_af",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Afeganistão"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/af.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Kabul",
+        "continente": "Ásia",
+        "sub_regiao": "Southern Asia"
+      }
+    },
+    {
+      "id": "pais_al",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Albânia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/al.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Tirana",
+        "continente": "Europa",
+        "sub_regiao": "Southeast Europe"
+      }
+    },
+    {
+      "id": "pais_de",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Alemanha"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/de.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Berlin",
+        "continente": "Europa",
+        "sub_regiao": "Western Europe"
+      }
+    },
+    {
+      "id": "pais_ax",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Alândia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ax.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Mariehamn",
+        "continente": "Europa",
+        "sub_regiao": "Northern Europe"
+      }
+    },
+    {
+      "id": "pais_ad",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Andorra"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ad.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Andorra la Vella",
+        "continente": "Europa",
+        "sub_regiao": "Southern Europe"
+      }
+    },
+    {
+      "id": "pais_ao",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Angola"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ao.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Luanda",
+        "continente": "África",
+        "sub_regiao": "Middle Africa"
+      }
+    },
+    {
+      "id": "pais_ai",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Anguilla"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ai.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "The Valley",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_aq",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Antártida"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/aq.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Sem capital definida",
+        "continente": "Antártida",
+        "sub_regiao": ""
+      }
+    },
+    {
+      "id": "pais_ag",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Antígua e Barbuda"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ag.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Saint John's",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_ar",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Argentina"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ar.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Buenos Aires",
+        "continente": "Américas",
+        "sub_regiao": "South America"
+      }
+    },
+    {
+      "id": "pais_dz",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Argélia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/dz.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Algiers",
+        "continente": "África",
+        "sub_regiao": "Northern Africa"
+      }
+    },
+    {
+      "id": "pais_am",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Arménia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/am.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Yerevan",
+        "continente": "Ásia",
+        "sub_regiao": "Western Asia"
+      }
+    },
+    {
+      "id": "pais_aw",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Aruba"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/aw.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Oranjestad",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_sa",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Arábia Saudita"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/sa.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Riyadh",
+        "continente": "Ásia",
+        "sub_regiao": "Western Asia"
+      }
+    },
+    {
+      "id": "pais_au",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Austrália"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/au.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Canberra",
+        "continente": "Oceania",
+        "sub_regiao": "Australia and New Zealand"
+      }
+    },
+    {
+      "id": "pais_az",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Azerbeijão"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/az.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Baku",
+        "continente": "Ásia",
+        "sub_regiao": "Western Asia"
+      }
+    },
+    {
+      "id": "pais_bs",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Bahamas"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/bs.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Nassau",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_bh",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Bahrein"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/bh.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Manama",
+        "continente": "Ásia",
+        "sub_regiao": "Western Asia"
+      }
+    },
+    {
+      "id": "pais_bd",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Bangladesh"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/bd.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Dhaka",
+        "continente": "Ásia",
+        "sub_regiao": "Southern Asia"
+      }
+    },
+    {
+      "id": "pais_bb",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Barbados"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/bb.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Bridgetown",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_bz",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Belize"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/bz.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Belmopan",
+        "continente": "Américas",
+        "sub_regiao": "Central America"
+      }
+    },
+    {
+      "id": "pais_bj",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Benin"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/bj.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Porto-Novo",
+        "continente": "África",
+        "sub_regiao": "Western Africa"
+      }
+    },
+    {
+      "id": "pais_bm",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Bermudas"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/bm.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Hamilton",
+        "continente": "Américas",
+        "sub_regiao": "North America"
+      }
+    },
+    {
+      "id": "pais_by",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Bielorússia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/by.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Minsk",
+        "continente": "Europa",
+        "sub_regiao": "Eastern Europe"
+      }
+    },
+    {
+      "id": "pais_bo",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Bolívia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/bo.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Sucre",
+        "continente": "Américas",
+        "sub_regiao": "South America"
+      }
+    },
+    {
+      "id": "pais_bw",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Botswana"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/bw.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Gaborone",
+        "continente": "África",
+        "sub_regiao": "Southern Africa"
+      }
+    },
+    {
+      "id": "pais_br",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Brasil"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/br.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Brasília",
+        "continente": "Américas",
+        "sub_regiao": "South America"
+      }
+    },
+    {
+      "id": "pais_bn",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Brunei"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/bn.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Bandar Seri Begawan",
+        "continente": "Ásia",
+        "sub_regiao": "South-Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_bg",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Bulgária"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/bg.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Sofia",
+        "continente": "Europa",
+        "sub_regiao": "Southeast Europe"
+      }
+    },
+    {
+      "id": "pais_bf",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Burkina Faso"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/bf.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Ouagadougou",
+        "continente": "África",
+        "sub_regiao": "Western Africa"
+      }
+    },
+    {
+      "id": "pais_bi",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Burundi"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/bi.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Gitega",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_bt",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Butão"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/bt.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Thimphu",
+        "continente": "Ásia",
+        "sub_regiao": "Southern Asia"
+      }
+    },
+    {
+      "id": "pais_be",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Bélgica"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/be.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Brussels",
+        "continente": "Europa",
+        "sub_regiao": "Western Europe"
+      }
+    },
+    {
+      "id": "pais_ba",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Bósnia e Herzegovina"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ba.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Sarajevo",
+        "continente": "Europa",
+        "sub_regiao": "Southeast Europe"
+      }
+    },
+    {
+      "id": "pais_cv",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Cabo Verde"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/cv.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Praia",
+        "continente": "África",
+        "sub_regiao": "Western Africa"
+      }
+    },
+    {
+      "id": "pais_cm",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Camarões"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/cm.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Yaoundé",
+        "continente": "África",
+        "sub_regiao": "Middle Africa"
+      }
+    },
+    {
+      "id": "pais_kh",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Camboja"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/kh.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Phnom Penh",
+        "continente": "Ásia",
+        "sub_regiao": "South-Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_ca",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Canadá"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ca.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Ottawa",
+        "continente": "Américas",
+        "sub_regiao": "North America"
+      }
+    },
+    {
+      "id": "pais_qa",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Catar"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/qa.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Doha",
+        "continente": "Ásia",
+        "sub_regiao": "Western Asia"
+      }
+    },
+    {
+      "id": "pais_kz",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Cazaquistão"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/kz.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Astana",
+        "continente": "Ásia",
+        "sub_regiao": "Central Asia"
+      }
+    },
+    {
+      "id": "pais_td",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Chade"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/td.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "N'Djamena",
+        "continente": "África",
+        "sub_regiao": "Middle Africa"
+      }
+    },
+    {
+      "id": "pais_cl",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Chile"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/cl.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Santiago",
+        "continente": "Américas",
+        "sub_regiao": "South America"
+      }
+    },
+    {
+      "id": "pais_cn",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "China"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/cn.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Beijing",
+        "continente": "Ásia",
+        "sub_regiao": "Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_cy",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Chipre"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/cy.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Nicosia",
+        "continente": "Europa",
+        "sub_regiao": "Southern Europe"
+      }
+    },
+    {
+      "id": "pais_cz",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Chéquia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/cz.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Prague",
+        "continente": "Europa",
+        "sub_regiao": "Central Europe"
+      }
+    },
+    {
+      "id": "pais_va",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Cidade do Vaticano"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/va.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Vatican City",
+        "continente": "Europa",
+        "sub_regiao": "Southern Europe"
+      }
+    },
+    {
+      "id": "pais_co",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Colômbia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/co.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Bogotá",
+        "continente": "Américas",
+        "sub_regiao": "South America"
+      }
+    },
+    {
+      "id": "pais_km",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Comores"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/km.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Moroni",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_cg",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Congo"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/cg.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Brazzaville",
+        "continente": "África",
+        "sub_regiao": "Middle Africa"
+      }
+    },
+    {
+      "id": "pais_kp",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Coreia do Norte"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/kp.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Pyongyang",
+        "continente": "Ásia",
+        "sub_regiao": "Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_kr",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Coreia do Sul"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/kr.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Seoul",
+        "continente": "Ásia",
+        "sub_regiao": "Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_cr",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Costa Rica"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/cr.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "San José",
+        "continente": "Américas",
+        "sub_regiao": "Central America"
+      }
+    },
+    {
+      "id": "pais_ci",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Costa do Marfim"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ci.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Yamoussoukro",
+        "continente": "África",
+        "sub_regiao": "Western Africa"
+      }
+    },
+    {
+      "id": "pais_hr",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Croácia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/hr.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Zagreb",
+        "continente": "Europa",
+        "sub_regiao": "Southeast Europe"
+      }
+    },
+    {
+      "id": "pais_cu",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Cuba"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/cu.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Havana",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_dk",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Dinamarca"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/dk.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Copenhagen",
+        "continente": "Europa",
+        "sub_regiao": "Northern Europe"
+      }
+    },
+    {
+      "id": "pais_dj",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Djibouti"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/dj.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Djibouti",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_dm",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Dominica"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/dm.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Roseau",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_eg",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Egito"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/eg.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Cairo",
+        "continente": "África",
+        "sub_regiao": "Northern Africa"
+      }
+    },
+    {
+      "id": "pais_sv",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "El Salvador"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/sv.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "San Salvador",
+        "continente": "Américas",
+        "sub_regiao": "Central America"
+      }
+    },
+    {
+      "id": "pais_ae",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Emirados Árabes Unidos"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ae.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Abu Dhabi",
+        "continente": "Ásia",
+        "sub_regiao": "Western Asia"
+      }
+    },
+    {
+      "id": "pais_ec",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Equador"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ec.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Quito",
+        "continente": "Américas",
+        "sub_regiao": "South America"
+      }
+    },
+    {
+      "id": "pais_er",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Eritreia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/er.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Asmara",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_sk",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Eslováquia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/sk.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Bratislava",
+        "continente": "Europa",
+        "sub_regiao": "Central Europe"
+      }
+    },
+    {
+      "id": "pais_si",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Eslovénia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/si.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Ljubljana",
+        "continente": "Europa",
+        "sub_regiao": "Central Europe"
+      }
+    },
+    {
+      "id": "pais_es",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Espanha"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/es.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Madrid",
+        "continente": "Europa",
+        "sub_regiao": "Southern Europe"
+      }
+    },
+    {
+      "id": "pais_sz",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Essuatíni"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/sz.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Lobamba",
+        "continente": "África",
+        "sub_regiao": "Southern Africa"
+      }
+    },
+    {
+      "id": "pais_us",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Estados Unidos"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/us.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Washington D.C.",
+        "continente": "Américas",
+        "sub_regiao": "North America"
+      }
+    },
+    {
+      "id": "pais_ee",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Estónia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ee.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Tallinn",
+        "continente": "Europa",
+        "sub_regiao": "Northern Europe"
+      }
+    },
+    {
+      "id": "pais_et",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Etiópia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/et.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Addis Ababa",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_fj",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Fiji"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/fj.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Suva",
+        "continente": "Oceania",
+        "sub_regiao": "Melanesia"
+      }
+    },
+    {
+      "id": "pais_ph",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Filipinas"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ph.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Manila",
+        "continente": "Ásia",
+        "sub_regiao": "South-Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_fi",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Finlândia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/fi.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Helsinki",
+        "continente": "Europa",
+        "sub_regiao": "Northern Europe"
+      }
+    },
+    {
+      "id": "pais_fr",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "França"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/fr.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Paris",
+        "continente": "Europa",
+        "sub_regiao": "Western Europe"
+      }
+    },
+    {
+      "id": "pais_ga",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Gabão"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ga.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Libreville",
+        "continente": "África",
+        "sub_regiao": "Middle Africa"
+      }
+    },
+    {
+      "id": "pais_gh",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Gana"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/gh.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Accra",
+        "continente": "África",
+        "sub_regiao": "Western Africa"
+      }
+    },
+    {
+      "id": "pais_ge",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Geórgia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ge.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Tbilisi",
+        "continente": "Ásia",
+        "sub_regiao": "Western Asia"
+      }
+    },
+    {
+      "id": "pais_gi",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Gibraltar"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/gi.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Gibraltar",
+        "continente": "Europa",
+        "sub_regiao": "Southern Europe"
+      }
+    },
+    {
+      "id": "pais_gd",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Granada"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/gd.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "St. George's",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_gl",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Gronelândia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/gl.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Nuuk",
+        "continente": "Américas",
+        "sub_regiao": "North America"
+      }
+    },
+    {
+      "id": "pais_gr",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Grécia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/gr.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Athens",
+        "continente": "Europa",
+        "sub_regiao": "Southern Europe"
+      }
+    },
+    {
+      "id": "pais_gp",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Guadalupe"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/gp.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Basse-Terre",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_gu",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Guam"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/gu.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Hagåtña",
+        "continente": "Oceania",
+        "sub_regiao": "Micronesia"
+      }
+    },
+    {
+      "id": "pais_gt",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Guatemala"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/gt.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Guatemala City",
+        "continente": "Américas",
+        "sub_regiao": "Central America"
+      }
+    },
+    {
+      "id": "pais_gg",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Guernsey"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/gg.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "St. Peter Port",
+        "continente": "Europa",
+        "sub_regiao": "Northern Europe"
+      }
+    },
+    {
+      "id": "pais_gy",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Guiana"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/gy.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Georgetown",
+        "continente": "Américas",
+        "sub_regiao": "South America"
+      }
+    },
+    {
+      "id": "pais_gf",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Guiana Francesa"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/gf.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Cayenne",
+        "continente": "Américas",
+        "sub_regiao": "South America"
+      }
+    },
+    {
+      "id": "pais_gn",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Guiné"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/gn.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Conakry",
+        "continente": "África",
+        "sub_regiao": "Western Africa"
+      }
+    },
+    {
+      "id": "pais_gq",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Guiné Equatorial"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/gq.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Malabo",
+        "continente": "África",
+        "sub_regiao": "Middle Africa"
+      }
+    },
+    {
+      "id": "pais_gw",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Guiné-Bissau"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/gw.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Bissau",
+        "continente": "África",
+        "sub_regiao": "Western Africa"
+      }
+    },
+    {
+      "id": "pais_gm",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Gâmbia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/gm.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Banjul",
+        "continente": "África",
+        "sub_regiao": "Western Africa"
+      }
+    },
+    {
+      "id": "pais_ht",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Haiti"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ht.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Port-au-Prince",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_nl",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Holanda"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/nl.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Amsterdam",
+        "continente": "Europa",
+        "sub_regiao": "Western Europe"
+      }
+    },
+    {
+      "id": "pais_hn",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Honduras"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/hn.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Tegucigalpa",
+        "continente": "Américas",
+        "sub_regiao": "Central America"
+      }
+    },
+    {
+      "id": "pais_hk",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Hong Kong"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/hk.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "City of Victoria",
+        "continente": "Ásia",
+        "sub_regiao": "Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_hu",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Hungria"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/hu.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Budapest",
+        "continente": "Europa",
+        "sub_regiao": "Central Europe"
+      }
+    },
+    {
+      "id": "pais_bv",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilha Bouvet"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/bv.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Sem capital definida",
+        "continente": "Antártida",
+        "sub_regiao": ""
+      }
+    },
+    {
+      "id": "pais_tw",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilha Formosa"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/tw.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Taipei",
+        "continente": "Ásia",
+        "sub_regiao": "Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_hm",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilha Heard e Ilhas McDonald"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/hm.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Sem capital definida",
+        "continente": "Antártida",
+        "sub_regiao": ""
+      }
+    },
+    {
+      "id": "pais_nf",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilha Norfolk"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/nf.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Kingston",
+        "continente": "Oceania",
+        "sub_regiao": "Australia and New Zealand"
+      }
+    },
+    {
+      "id": "pais_im",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilha de Man"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/im.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Douglas",
+        "continente": "Europa",
+        "sub_regiao": "Northern Europe"
+      }
+    },
+    {
+      "id": "pais_cx",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilha do Natal"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/cx.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Flying Fish Cove",
+        "continente": "Oceania",
+        "sub_regiao": "Australia and New Zealand"
+      }
+    },
+    {
+      "id": "pais_ky",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilhas Caimão"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ky.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "George Town",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_cc",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilhas Cocos (Keeling)"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/cc.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "West Island",
+        "continente": "Oceania",
+        "sub_regiao": "Australia and New Zealand"
+      }
+    },
+    {
+      "id": "pais_ck",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilhas Cook"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ck.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Avarua",
+        "continente": "Oceania",
+        "sub_regiao": "Polynesia"
+      }
+    },
+    {
+      "id": "pais_fo",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilhas Faroé"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/fo.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Tórshavn",
+        "continente": "Europa",
+        "sub_regiao": "Northern Europe"
+      }
+    },
+    {
+      "id": "pais_gs",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilhas Geórgia do Sul e Sandwich do Sul"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/gs.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "King Edward Point",
+        "continente": "Antártida",
+        "sub_regiao": ""
+      }
+    },
+    {
+      "id": "pais_fk",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilhas Malvinas"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/fk.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Stanley",
+        "continente": "Américas",
+        "sub_regiao": "South America"
+      }
+    },
+    {
+      "id": "pais_mh",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilhas Marshall"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/mh.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Majuro",
+        "continente": "Oceania",
+        "sub_regiao": "Micronesia"
+      }
+    },
+    {
+      "id": "pais_um",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilhas Menores Distantes dos Estados Unidos"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/um.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Sem capital definida",
+        "continente": "Américas",
+        "sub_regiao": "North America"
+      }
+    },
+    {
+      "id": "pais_pn",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilhas Pitcairn"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/pn.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Adamstown",
+        "continente": "Oceania",
+        "sub_regiao": "Polynesia"
+      }
+    },
+    {
+      "id": "pais_sb",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilhas Salomão"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/sb.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Honiara",
+        "continente": "Oceania",
+        "sub_regiao": "Melanesia"
+      }
+    },
+    {
+      "id": "pais_sj",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilhas Svalbard e Jan Mayen"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/sj.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Longyearbyen",
+        "continente": "Europa",
+        "sub_regiao": "Northern Europe"
+      }
+    },
+    {
+      "id": "pais_tc",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilhas Turks e Caicos"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/tc.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Cockburn Town",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_vg",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilhas Virgens"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/vg.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Road Town",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_vi",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ilhas Virgens dos Estados Unidos"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/vi.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Charlotte Amalie",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_id",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Indonésia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/id.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Jakarta",
+        "continente": "Ásia",
+        "sub_regiao": "South-Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_iq",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Iraque"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/iq.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Baghdad",
+        "continente": "Ásia",
+        "sub_regiao": "Western Asia"
+      }
+    },
+    {
+      "id": "pais_ie",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Irlanda"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ie.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Dublin",
+        "continente": "Europa",
+        "sub_regiao": "Northern Europe"
+      }
+    },
+    {
+      "id": "pais_ir",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Irão"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ir.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Tehran",
+        "continente": "Ásia",
+        "sub_regiao": "Southern Asia"
+      }
+    },
+    {
+      "id": "pais_is",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Islândia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/is.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Reykjavik",
+        "continente": "Europa",
+        "sub_regiao": "Northern Europe"
+      }
+    },
+    {
+      "id": "pais_il",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Israel"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/il.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Jerusalem",
+        "continente": "Ásia",
+        "sub_regiao": "Western Asia"
+      }
+    },
+    {
+      "id": "pais_it",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Itália"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/it.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Rome",
+        "continente": "Europa",
+        "sub_regiao": "Southern Europe"
+      }
+    },
+    {
+      "id": "pais_ye",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Iémen"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ye.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Sana'a",
+        "continente": "Ásia",
+        "sub_regiao": "Western Asia"
+      }
+    },
+    {
+      "id": "pais_jm",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Jamaica"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/jm.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Kingston",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_jp",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Japão"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/jp.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Tokyo",
+        "continente": "Ásia",
+        "sub_regiao": "Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_je",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Jersey"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/je.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Saint Helier",
+        "continente": "Europa",
+        "sub_regiao": "Northern Europe"
+      }
+    },
+    {
+      "id": "pais_jo",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Jordânia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/jo.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Amman",
+        "continente": "Ásia",
+        "sub_regiao": "Western Asia"
+      }
+    },
+    {
+      "id": "pais_ki",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Kiribati"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ki.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "South Tarawa",
+        "continente": "Oceania",
+        "sub_regiao": "Micronesia"
+      }
+    },
+    {
+      "id": "pais_xk",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Kosovo"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/xk.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Pristina",
+        "continente": "Europa",
+        "sub_regiao": "Southeast Europe"
+      }
+    },
+    {
+      "id": "pais_kw",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Kuwait"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/kw.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Kuwait City",
+        "continente": "Ásia",
+        "sub_regiao": "Western Asia"
+      }
+    },
+    {
+      "id": "pais_la",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Laos"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/la.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Vientiane",
+        "continente": "Ásia",
+        "sub_regiao": "South-Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_ls",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Lesoto"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ls.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Maseru",
+        "continente": "África",
+        "sub_regiao": "Southern Africa"
+      }
+    },
+    {
+      "id": "pais_lv",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Letónia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/lv.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Riga",
+        "continente": "Europa",
+        "sub_regiao": "Northern Europe"
+      }
+    },
+    {
+      "id": "pais_lr",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Libéria"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/lr.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Monrovia",
+        "continente": "África",
+        "sub_regiao": "Western Africa"
+      }
+    },
+    {
+      "id": "pais_li",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Liechtenstein"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/li.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Vaduz",
+        "continente": "Europa",
+        "sub_regiao": "Western Europe"
+      }
+    },
+    {
+      "id": "pais_lt",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Lituânia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/lt.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Vilnius",
+        "continente": "Europa",
+        "sub_regiao": "Northern Europe"
+      }
+    },
+    {
+      "id": "pais_lu",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Luxemburgo"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/lu.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Luxembourg",
+        "continente": "Europa",
+        "sub_regiao": "Western Europe"
+      }
+    },
+    {
+      "id": "pais_lb",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Líbano"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/lb.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Beirut",
+        "continente": "Ásia",
+        "sub_regiao": "Western Asia"
+      }
+    },
+    {
+      "id": "pais_ly",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Líbia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ly.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Tripoli",
+        "continente": "África",
+        "sub_regiao": "Northern Africa"
+      }
+    },
+    {
+      "id": "pais_mo",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Macau"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/mo.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Sem capital definida",
+        "continente": "Ásia",
+        "sub_regiao": "Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_mk",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Macedónia do Norte"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/mk.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Skopje",
+        "continente": "Europa",
+        "sub_regiao": "Southeast Europe"
+      }
+    },
+    {
+      "id": "pais_mg",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Madagáscar"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/mg.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Antananarivo",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_mw",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Malawi"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/mw.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Lilongwe",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_mv",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Maldivas"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/mv.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Malé",
+        "continente": "Ásia",
+        "sub_regiao": "Southern Asia"
+      }
+    },
+    {
+      "id": "pais_ml",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Mali"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ml.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Bamako",
+        "continente": "África",
+        "sub_regiao": "Western Africa"
+      }
+    },
+    {
+      "id": "pais_mt",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Malta"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/mt.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Valletta",
+        "continente": "Europa",
+        "sub_regiao": "Southern Europe"
+      }
+    },
+    {
+      "id": "pais_my",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Malásia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/my.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Kuala Lumpur",
+        "continente": "Ásia",
+        "sub_regiao": "South-Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_mp",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Marianas Setentrionais"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/mp.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Saipan",
+        "continente": "Oceania",
+        "sub_regiao": "Micronesia"
+      }
+    },
+    {
+      "id": "pais_ma",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Marrocos"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ma.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Rabat",
+        "continente": "África",
+        "sub_regiao": "Northern Africa"
+      }
+    },
+    {
+      "id": "pais_mq",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Martinica"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/mq.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Fort-de-France",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_mr",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Mauritânia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/mr.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Nouakchott",
+        "continente": "África",
+        "sub_regiao": "Western Africa"
+      }
+    },
+    {
+      "id": "pais_mu",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Maurício"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/mu.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Port Louis",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_yt",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Mayotte"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/yt.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Mamoudzou",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_fm",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Micronésia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/fm.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Palikir",
+        "continente": "Oceania",
+        "sub_regiao": "Micronesia"
+      }
+    },
+    {
+      "id": "pais_md",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Moldávia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/md.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Chișinău",
+        "continente": "Europa",
+        "sub_regiao": "Eastern Europe"
+      }
+    },
+    {
+      "id": "pais_mn",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Mongólia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/mn.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Ulan Bator",
+        "continente": "Ásia",
+        "sub_regiao": "Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_me",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Montenegro"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/me.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Podgorica",
+        "continente": "Europa",
+        "sub_regiao": "Southeast Europe"
+      }
+    },
+    {
+      "id": "pais_ms",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Montserrat"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ms.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Plymouth",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_mz",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Moçambique"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/mz.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Maputo",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_mm",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Myanmar"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/mm.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Naypyidaw",
+        "continente": "Ásia",
+        "sub_regiao": "South-Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_mx",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "México"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/mx.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Mexico City",
+        "continente": "Américas",
+        "sub_regiao": "North America"
+      }
+    },
+    {
+      "id": "pais_mc",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Mónaco"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/mc.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Monaco",
+        "continente": "Europa",
+        "sub_regiao": "Western Europe"
+      }
+    },
+    {
+      "id": "pais_na",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Namíbia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/na.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Windhoek",
+        "continente": "África",
+        "sub_regiao": "Southern Africa"
+      }
+    },
+    {
+      "id": "pais_nr",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Nauru"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/nr.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Yaren",
+        "continente": "Oceania",
+        "sub_regiao": "Micronesia"
+      }
+    },
+    {
+      "id": "pais_np",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Nepal"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/np.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Kathmandu",
+        "continente": "Ásia",
+        "sub_regiao": "Southern Asia"
+      }
+    },
+    {
+      "id": "pais_ni",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Nicarágua"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ni.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Managua",
+        "continente": "Américas",
+        "sub_regiao": "Central America"
+      }
+    },
+    {
+      "id": "pais_ng",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Nigéria"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ng.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Abuja",
+        "continente": "África",
+        "sub_regiao": "Western Africa"
+      }
+    },
+    {
+      "id": "pais_nu",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Niue"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/nu.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Alofi",
+        "continente": "Oceania",
+        "sub_regiao": "Polynesia"
+      }
+    },
+    {
+      "id": "pais_no",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Noruega"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/no.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Oslo",
+        "continente": "Europa",
+        "sub_regiao": "Northern Europe"
+      }
+    },
+    {
+      "id": "pais_nc",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Nova Caledónia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/nc.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Nouméa",
+        "continente": "Oceania",
+        "sub_regiao": "Melanesia"
+      }
+    },
+    {
+      "id": "pais_nz",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Nova Zelândia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/nz.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Wellington",
+        "continente": "Oceania",
+        "sub_regiao": "Australia and New Zealand"
+      }
+    },
+    {
+      "id": "pais_ne",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Níger"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ne.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Niamey",
+        "continente": "África",
+        "sub_regiao": "Western Africa"
+      }
+    },
+    {
+      "id": "pais_om",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Omã"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/om.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Muscat",
+        "continente": "Ásia",
+        "sub_regiao": "Western Asia"
+      }
+    },
+    {
+      "id": "pais_pw",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Palau"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/pw.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Ngerulmud",
+        "continente": "Oceania",
+        "sub_regiao": "Micronesia"
+      }
+    },
+    {
+      "id": "pais_ps",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Palestina"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ps.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Ramallah",
+        "continente": "Ásia",
+        "sub_regiao": "Western Asia"
+      }
+    },
+    {
+      "id": "pais_pa",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Panamá"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/pa.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Panama City",
+        "continente": "Américas",
+        "sub_regiao": "Central America"
+      }
+    },
+    {
+      "id": "pais_pg",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Papua Nova Guiné"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/pg.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Port Moresby",
+        "continente": "Oceania",
+        "sub_regiao": "Melanesia"
+      }
+    },
+    {
+      "id": "pais_pk",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Paquistão"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/pk.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Islamabad",
+        "continente": "Ásia",
+        "sub_regiao": "Southern Asia"
+      }
+    },
+    {
+      "id": "pais_py",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Paraguai"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/py.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Asunción",
+        "continente": "Américas",
+        "sub_regiao": "South America"
+      }
+    },
+    {
+      "id": "pais_bq",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Países Baixos Caribenhos"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/bq.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Kralendijk",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_pe",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Perú"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/pe.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Lima",
+        "continente": "Américas",
+        "sub_regiao": "South America"
+      }
+    },
+    {
+      "id": "pais_pf",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Polinésia Francesa"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/pf.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Papeetē",
+        "continente": "Oceania",
+        "sub_regiao": "Polynesia"
+      }
+    },
+    {
+      "id": "pais_pl",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Polónia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/pl.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Warsaw",
+        "continente": "Europa",
+        "sub_regiao": "Central Europe"
+      }
+    },
+    {
+      "id": "pais_pr",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Porto Rico"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/pr.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "San Juan",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_pt",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Portugal"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/pt.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Lisbon",
+        "continente": "Europa",
+        "sub_regiao": "Southern Europe"
+      }
+    },
+    {
+      "id": "pais_kg",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Quirguistão"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/kg.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Bishkek",
+        "continente": "Ásia",
+        "sub_regiao": "Central Asia"
+      }
+    },
+    {
+      "id": "pais_ke",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Quénia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ke.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Nairobi",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_gb",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Reino Unido"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/gb.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "London",
+        "continente": "Europa",
+        "sub_regiao": "Northern Europe"
+      }
+    },
+    {
+      "id": "pais_cf",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "República Centro-Africana"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/cf.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Bangui",
+        "continente": "África",
+        "sub_regiao": "Middle Africa"
+      }
+    },
+    {
+      "id": "pais_cd",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "República Democrática do Congo"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/cd.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Kinshasa",
+        "continente": "África",
+        "sub_regiao": "Middle Africa"
+      }
+    },
+    {
+      "id": "pais_do",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "República Dominicana"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/do.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Santo Domingo",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_re",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Reunião"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/re.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Saint-Denis",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_ro",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Roménia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ro.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Bucharest",
+        "continente": "Europa",
+        "sub_regiao": "Southeast Europe"
+      }
+    },
+    {
+      "id": "pais_rw",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ruanda"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/rw.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Kigali",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_ru",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Rússia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ru.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Moscow",
+        "continente": "Europa",
+        "sub_regiao": "Eastern Europe"
+      }
+    },
+    {
+      "id": "pais_eh",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Saara Ocidental"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/eh.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "El Aaiún",
+        "continente": "África",
+        "sub_regiao": "Northern Africa"
+      }
+    },
+    {
+      "id": "pais_pm",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Saint-Pierre e Miquelon"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/pm.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Saint-Pierre",
+        "continente": "Américas",
+        "sub_regiao": "North America"
+      }
+    },
+    {
+      "id": "pais_ws",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Samoa"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ws.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Apia",
+        "continente": "Oceania",
+        "sub_regiao": "Polynesia"
+      }
+    },
+    {
+      "id": "pais_as",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Samoa Americana"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/as.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Pago Pago",
+        "continente": "Oceania",
+        "sub_regiao": "Polynesia"
+      }
+    },
+    {
+      "id": "pais_sm",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "San Marino"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/sm.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "City of San Marino",
+        "continente": "Europa",
+        "sub_regiao": "Southern Europe"
+      }
+    },
+    {
+      "id": "pais_sh",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Santa Helena, Ascensão e Tristão da Cunha"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/sh.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Jamestown",
+        "continente": "África",
+        "sub_regiao": "Western Africa"
+      }
+    },
+    {
+      "id": "pais_lc",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Santa Lúcia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/lc.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Castries",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_sc",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Seicheles"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/sc.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Victoria",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_sn",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Senegal"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/sn.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Dakar",
+        "continente": "África",
+        "sub_regiao": "Western Africa"
+      }
+    },
+    {
+      "id": "pais_sl",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Serra Leoa"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/sl.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Freetown",
+        "continente": "África",
+        "sub_regiao": "Western Africa"
+      }
+    },
+    {
+      "id": "pais_sg",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Singapura"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/sg.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Singapore",
+        "continente": "Ásia",
+        "sub_regiao": "South-Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_so",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Somália"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/so.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Mogadishu",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_lk",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Sri Lanka"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/lk.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Colombo",
+        "continente": "Ásia",
+        "sub_regiao": "Southern Asia"
+      }
+    },
+    {
+      "id": "pais_sd",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Sudão"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/sd.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Khartoum",
+        "continente": "África",
+        "sub_regiao": "Northern Africa"
+      }
+    },
+    {
+      "id": "pais_ss",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Sudão do Sul"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ss.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Juba",
+        "continente": "África",
+        "sub_regiao": "Middle Africa"
+      }
+    },
+    {
+      "id": "pais_sr",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Suriname"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/sr.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Paramaribo",
+        "continente": "Américas",
+        "sub_regiao": "South America"
+      }
+    },
+    {
+      "id": "pais_se",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Suécia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/se.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Stockholm",
+        "continente": "Europa",
+        "sub_regiao": "Northern Europe"
+      }
+    },
+    {
+      "id": "pais_ch",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Suíça"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ch.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Bern",
+        "continente": "Europa",
+        "sub_regiao": "Western Europe"
+      }
+    },
+    {
+      "id": "pais_bl",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "São Bartolomeu"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/bl.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Gustavia",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_kn",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "São Cristóvão e Nevis"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/kn.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Basseterre",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_mf",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "São Martinho"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/mf.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Marigot",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_sx",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "São Martinho"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/sx.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Philipsburg",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_st",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "São Tomé e Príncipe"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/st.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "São Tomé",
+        "continente": "África",
+        "sub_regiao": "Middle Africa"
+      }
+    },
+    {
+      "id": "pais_vc",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "São Vincente e Granadinas"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/vc.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Kingstown",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_rs",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Sérvia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/rs.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Belgrade",
+        "continente": "Europa",
+        "sub_regiao": "Southeast Europe"
+      }
+    },
+    {
+      "id": "pais_sy",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Síria"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/sy.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Damascus",
+        "continente": "Ásia",
+        "sub_regiao": "Western Asia"
+      }
+    },
+    {
+      "id": "pais_th",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Tailândia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/th.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Bangkok",
+        "continente": "Ásia",
+        "sub_regiao": "South-Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_tj",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Tajiquistão"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/tj.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Dushanbe",
+        "continente": "Ásia",
+        "sub_regiao": "Central Asia"
+      }
+    },
+    {
+      "id": "pais_tz",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Tanzânia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/tz.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Dodoma",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_tf",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Terras Austrais e Antárticas Francesas"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/tf.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Port-aux-Français",
+        "continente": "Antártida",
+        "sub_regiao": ""
+      }
+    },
+    {
+      "id": "pais_io",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Território Britânico do Oceano Índico"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/io.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Diego Garcia",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_tl",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Timor-Leste"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/tl.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Dili",
+        "continente": "Ásia",
+        "sub_regiao": "South-Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_tg",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Togo"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/tg.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Lomé",
+        "continente": "África",
+        "sub_regiao": "Western Africa"
+      }
+    },
+    {
+      "id": "pais_tk",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Tokelau"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/tk.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Fakaofo",
+        "continente": "Oceania",
+        "sub_regiao": "Polynesia"
+      }
+    },
+    {
+      "id": "pais_to",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Tonga"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/to.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Nuku'alofa",
+        "continente": "Oceania",
+        "sub_regiao": "Polynesia"
+      }
+    },
+    {
+      "id": "pais_tt",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Trinidade e Tobago"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/tt.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Port of Spain",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_tn",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Tunísia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/tn.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Tunis",
+        "continente": "África",
+        "sub_regiao": "Northern Africa"
+      }
+    },
+    {
+      "id": "pais_tm",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Turquemenistão"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/tm.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Ashgabat",
+        "continente": "Ásia",
+        "sub_regiao": "Central Asia"
+      }
+    },
+    {
+      "id": "pais_tr",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Turquia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/tr.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Ankara",
+        "continente": "Ásia",
+        "sub_regiao": "Western Asia"
+      }
+    },
+    {
+      "id": "pais_tv",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Tuvalu"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/tv.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Funafuti",
+        "continente": "Oceania",
+        "sub_regiao": "Polynesia"
+      }
+    },
+    {
+      "id": "pais_ua",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ucrânia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ua.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Kyiv",
+        "continente": "Europa",
+        "sub_regiao": "Eastern Europe"
+      }
+    },
+    {
+      "id": "pais_ug",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Uganda"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ug.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Kampala",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_uy",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Uruguai"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/uy.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Montevideo",
+        "continente": "Américas",
+        "sub_regiao": "South America"
+      }
+    },
+    {
+      "id": "pais_uz",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Uzbequistão"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/uz.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Tashkent",
+        "continente": "Ásia",
+        "sub_regiao": "Central Asia"
+      }
+    },
+    {
+      "id": "pais_vu",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Vanuatu"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/vu.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Port Vila",
+        "continente": "Oceania",
+        "sub_regiao": "Melanesia"
+      }
+    },
+    {
+      "id": "pais_ve",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Venezuela"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/ve.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Caracas",
+        "continente": "Américas",
+        "sub_regiao": "South America"
+      }
+    },
+    {
+      "id": "pais_vn",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Vietname"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/vn.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Hanoi",
+        "continente": "Ásia",
+        "sub_regiao": "South-Eastern Asia"
+      }
+    },
+    {
+      "id": "pais_wf",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Wallis e Futuna"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/wf.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Mata-Utu",
+        "continente": "Oceania",
+        "sub_regiao": "Polynesia"
+      }
+    },
+    {
+      "id": "pais_zw",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Zimbabwe"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/zw.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Harare",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_zm",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Zâmbia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/zm.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Lusaka",
+        "continente": "África",
+        "sub_regiao": "Eastern Africa"
+      }
+    },
+    {
+      "id": "pais_cw",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "ilha da Curação"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/cw.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Willemstad",
+        "continente": "Américas",
+        "sub_regiao": "Caribbean"
+      }
+    },
+    {
+      "id": "pais_za",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "África do Sul"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/za.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Pretoria",
+        "continente": "África",
+        "sub_regiao": "Southern Africa"
+      }
+    },
+    {
+      "id": "pais_at",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Áustria"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/at.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "Vienna",
+        "continente": "Europa",
+        "sub_regiao": "Central Europe"
+      }
+    },
+    {
+      "id": "pais_in",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Índia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "bandeiras/in.svg"
+      },
+      "ficha_tecnica": {
+        "capital": "New Delhi",
+        "continente": "Ásia",
+        "sub_regiao": "Southern Asia"
+      }
+    }
+  ]
+}

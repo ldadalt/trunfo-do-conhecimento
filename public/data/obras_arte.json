@@ -1,0 +1,2947 @@
+{
+  "categoria": "obras_arte",
+  "nome": "Obras de Arte Classicas",
+  "pares": [
+    {
+      "id": "obra_a_bar_at_the_folies_bergere_edouard_manet",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "A Bar at the Folies-Bergere"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/a_bar_at_the_folies_bergere_edouard_manet.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Edouard Manet",
+        "ano": "1882",
+        "movimento_estilo": "Impressionism",
+        "colecao_museu": "Courtauld Gallery"
+      }
+    },
+    {
+      "id": "obra_a_burial_at_ornans_gustave_courbet",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "A Burial at Ornans"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/a_burial_at_ornans_gustave_courbet.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Gustave Courbet",
+        "ano": "1846",
+        "movimento_estilo": "realism",
+        "colecao_museu": "Musée d'Orsay"
+      }
+    },
+    {
+      "id": "obra_a_sunday_afternoon_on_the_island_of_la_grande_jatte_georges_seurat",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "A Sunday Afternoon on the Island of La Grande Jatte"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/a_sunday_afternoon_on_the_island_of_la_grande_jatte_georges_seurat.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Georges Seurat",
+        "ano": "1884",
+        "movimento_estilo": "pointillism",
+        "colecao_museu": "Art Institute of Chicago"
+      }
+    },
+    {
+      "id": "obra_american_gothic_grant_wood",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "American Gothic"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/american_gothic_grant_wood.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Grant Wood",
+        "ano": "1930",
+        "movimento_estilo": "Regionalism",
+        "colecao_museu": "Art Institute of Chicago"
+      }
+    },
+    {
+      "id": "obra_american_progress_john_gast",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "American Progress"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/american_progress_john_gast.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "John Gast",
+        "ano": "1872",
+        "movimento_estilo": "-",
+        "colecao_museu": "Autry Museum of the American West"
+      }
+    },
+    {
+      "id": "obra_assumption_of_the_virgin_titian",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Assumption of the Virgin"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/assumption_of_the_virgin_titian.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Titian",
+        "ano": "1517",
+        "movimento_estilo": "Venetian school",
+        "colecao_museu": "Santa Maria Gloriosa dei Frari"
+      }
+    },
+    {
+      "id": "obra_at_the_moulin_rouge_henri_de_toulouse_lautrec",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "At the Moulin Rouge"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/at_the_moulin_rouge_henri_de_toulouse_lautrec.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Henri de Toulouse-Lautrec",
+        "ano": "1892",
+        "movimento_estilo": "Post-impressionism",
+        "colecao_museu": "Art Institute of Chicago"
+      }
+    },
+    {
+      "id": "obra_automat_edward_hopper",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Automat"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/automat_edward_hopper.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Edward Hopper",
+        "ano": "Desconhecido",
+        "movimento_estilo": "-",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_bacchus_and_ariadne_titian",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Bacchus and Ariadne"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/bacchus_and_ariadne_titian.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Titian",
+        "ano": "1520",
+        "movimento_estilo": "Venetian school",
+        "colecao_museu": "National Gallery"
+      }
+    },
+    {
+      "id": "obra_bacchus_caravaggio",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Bacchus"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/bacchus_caravaggio.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Caravaggio",
+        "ano": "1593",
+        "movimento_estilo": "Italian Baroque painting",
+        "colecao_museu": "Uffizi Gallery"
+      }
+    },
+    {
+      "id": "obra_bal_du_moulin_de_la_galette_pierre_auguste_renoir",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Bal du moulin de la Galette"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/bal_du_moulin_de_la_galette_pierre_auguste_renoir.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Pierre-Auguste Renoir",
+        "ano": "1876",
+        "movimento_estilo": "-",
+        "colecao_museu": "Department of Paintings of the Louvre"
+      }
+    },
+    {
+      "id": "obra_barge_haulers_on_the_volga_ilya_repin",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Barge Haulers on the Volga"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/barge_haulers_on_the_volga_ilya_repin.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Ilya Repin",
+        "ano": "1870",
+        "movimento_estilo": "social realism",
+        "colecao_museu": "Russian Museum"
+      }
+    },
+    {
+      "id": "obra_bathers_at_asnieres_georges_seurat",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Bathers at Asnieres"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/bathers_at_asnieres_georges_seurat.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Georges Seurat",
+        "ano": "1884",
+        "movimento_estilo": "Post-impressionism",
+        "colecao_museu": "National Gallery"
+      }
+    },
+    {
+      "id": "obra_black_square_kazimir_malevich",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Black Square"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/black_square_kazimir_malevich.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Kazimir Malevich",
+        "ano": "1915",
+        "movimento_estilo": "Suprematism",
+        "colecao_museu": "Tretyakov Gallery"
+      }
+    },
+    {
+      "id": "obra_boulevard_des_capucines_claude_monet",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Boulevard des Capucines"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/boulevard_des_capucines_claude_monet.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Claude Monet",
+        "ano": "1873",
+        "movimento_estilo": "-",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_boy_with_a_basket_of_fruit_caravaggio",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Boy with a Basket of Fruit"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/boy_with_a_basket_of_fruit_caravaggio.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Caravaggio",
+        "ano": "1594",
+        "movimento_estilo": "Italian Baroque painting",
+        "colecao_museu": "Galleria Borghese"
+      }
+    },
+    {
+      "id": "obra_broadway_boogie_woogie_piet_mondrian",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Broadway Boogie Woogie"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/broadway_boogie_woogie_piet_mondrian.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Piet Mondrian",
+        "ano": "1942",
+        "movimento_estilo": "neoplasticism",
+        "colecao_museu": "Museum of Modern Art"
+      }
+    },
+    {
+      "id": "obra_cafe_terrace_at_night_vincent_van_gogh",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Cafe Terrace at Night"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/cafe_terrace_at_night_vincent_van_gogh.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Vincent van Gogh",
+        "ano": "1888",
+        "movimento_estilo": "Post-impressionism",
+        "colecao_museu": "Kröller-Müller Museum"
+      }
+    },
+    {
+      "id": "obra_christ_in_the_house_of_martha_and_mary_diego_velazquez",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Christ in the House of Martha and Mary"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/christ_in_the_house_of_martha_and_mary_diego_velazquez.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Diego Velazquez",
+        "ano": "1618",
+        "movimento_estilo": "-",
+        "colecao_museu": "National Gallery"
+      }
+    },
+    {
+      "id": "obra_composition_vii_wassily_kandinsky",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Composition VII"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/composition_vii_wassily_kandinsky.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Wassily Kandinsky",
+        "ano": "1913",
+        "movimento_estilo": "Expressionism",
+        "colecao_museu": "Tretyakov Gallery"
+      }
+    },
+    {
+      "id": "obra_composition_viii_wassily_kandinsky",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Composition VIII"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/composition_viii_wassily_kandinsky.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Wassily Kandinsky",
+        "ano": "1923",
+        "movimento_estilo": "-",
+        "colecao_museu": "Solomon R. Guggenheim Museum"
+      }
+    },
+    {
+      "id": "obra_composition_with_red_blue_and_yellow_piet_mondrian",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Composition with Red Blue and Yellow"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/composition_with_red_blue_and_yellow_piet_mondrian.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Piet Mondrian",
+        "ano": "1930",
+        "movimento_estilo": "neoplasticism",
+        "colecao_museu": "Kunsthaus Zürich"
+      }
+    },
+    {
+      "id": "obra_dante_and_virgil_in_hell_eugene_delacroix",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Dante and Virgil in Hell"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/dante_and_virgil_in_hell_eugene_delacroix.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Eugene Delacroix",
+        "ano": "1822",
+        "movimento_estilo": "Romanticism",
+        "colecao_museu": "Department of Paintings of the Louvre"
+      }
+    },
+    {
+      "id": "obra_david_michelangelo",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "David"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/david_michelangelo.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Michelangelo",
+        "ano": "Desconhecido",
+        "movimento_estilo": "hyperrealism",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_dido_building_carthage_j_m_w_turner",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Dido Building Carthage"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/dido_building_carthage_j_m_w_turner.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "J. M. W. Turner",
+        "ano": "1815",
+        "movimento_estilo": "-",
+        "colecao_museu": "National Gallery"
+      }
+    },
+    {
+      "id": "obra_discobolus_myron",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Discobolus"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/discobolus_myron.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Myron",
+        "ano": "0450",
+        "movimento_estilo": "-",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_early_sunday_morning_edward_hopper",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Early Sunday Morning"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/early_sunday_morning_edward_hopper.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Edward Hopper",
+        "ano": "1930",
+        "movimento_estilo": "American realism",
+        "colecao_museu": "Whitney Museum of American Art"
+      }
+    },
+    {
+      "id": "obra_fine_wind_clear_morning_katsushika_hokusai",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Fine Wind, Clear Morning"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/fine_wind_clear_morning_katsushika_hokusai.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Katsushika Hokusai",
+        "ano": "1830",
+        "movimento_estilo": "-",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_george_washington_gilbert_stuart",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "George Washington"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/george_washington_gilbert_stuart.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Gilbert Stuart",
+        "ano": "Desconhecido",
+        "movimento_estilo": "-",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_ghent_altarpiece_jan_van_eyck",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ghent Altarpiece"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/ghent_altarpiece_jan_van_eyck.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Jan van Eyck",
+        "ano": "1432",
+        "movimento_estilo": "Early Netherlandish painting",
+        "colecao_museu": "St Bavo's Cathedral"
+      }
+    },
+    {
+      "id": "obra_girl_reading_a_letter_at_an_open_window_johannes_vermeer",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Girl Reading a Letter at an Open Window"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/girl_reading_a_letter_at_an_open_window_johannes_vermeer.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Johannes Vermeer",
+        "ano": "1658",
+        "movimento_estilo": "Dutch Golden Age painting",
+        "colecao_museu": "Staatliche Kunstsammlungen Dresden"
+      }
+    },
+    {
+      "id": "obra_girl_with_a_pearl_earring_johannes_vermeer",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Girl with a Pearl Earring"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/girl_with_a_pearl_earring_johannes_vermeer.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Johannes Vermeer",
+        "ano": "1665",
+        "movimento_estilo": "Dutch Golden Age painting",
+        "colecao_museu": "Mauritshuis"
+      }
+    },
+    {
+      "id": "obra_guernica_pablo_picasso",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Guernica"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/guernica_pablo_picasso.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Pablo Picasso",
+        "ano": "1937",
+        "movimento_estilo": "cubism",
+        "colecao_museu": "Museo Nacional Centro de Arte Reina Sofía"
+      }
+    },
+    {
+      "id": "obra_hunters_in_the_snow_pieter_bruegel_the_elder",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Hunters in the Snow"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/hunters_in_the_snow_pieter_bruegel_the_elder.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Pieter Bruegel the Elder",
+        "ano": "Desconhecido",
+        "movimento_estilo": "-",
+        "colecao_museu": "Charlier Museum"
+      }
+    },
+    {
+      "id": "obra_impression_sunrise_claude_monet",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Impression, Sunrise"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/impression_sunrise_claude_monet.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Claude Monet",
+        "ano": "1872",
+        "movimento_estilo": "Impressionism",
+        "colecao_museu": "Musée Marmottan Monet"
+      }
+    },
+    {
+      "id": "obra_irises_vincent_van_gogh",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Irises"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/irises_vincent_van_gogh.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Vincent van Gogh",
+        "ano": "1889",
+        "movimento_estilo": "Post-impressionism",
+        "colecao_museu": "J. Paul Getty Museum"
+      }
+    },
+    {
+      "id": "obra_isenheim_altarpiece_matthias_grunewald",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Isenheim Altarpiece"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/isenheim_altarpiece_matthias_grunewald.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Matthias Grunewald",
+        "ano": "1510",
+        "movimento_estilo": "Northern Renaissance",
+        "colecao_museu": "Unterlinden Museum"
+      }
+    },
+    {
+      "id": "obra_ivan_the_terrible_and_his_son_ivan_ilya_repin",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ivan the Terrible and His Son Ivan"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/ivan_the_terrible_and_his_son_ivan_ilya_repin.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Ilya Repin",
+        "ano": "1883",
+        "movimento_estilo": "-",
+        "colecao_museu": "Tretyakov Gallery"
+      }
+    },
+    {
+      "id": "obra_judith_and_holofernes_artemisia_gentileschi",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Judith and Holofernes"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/judith_and_holofernes_artemisia_gentileschi.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Artemisia Gentileschi",
+        "ano": "1880",
+        "movimento_estilo": "-",
+        "colecao_museu": "Museu Nacional de Belas Artes"
+      }
+    },
+    {
+      "id": "obra_judith_beheading_holofernes_caravaggio",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Judith Beheading Holofernes"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/judith_beheading_holofernes_caravaggio.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Caravaggio",
+        "ano": "1598",
+        "movimento_estilo": "Baroque",
+        "colecao_museu": "Galleria Nazionale d'Arte Antica"
+      }
+    },
+    {
+      "id": "obra_kindred_spirits_asher_brown_durand",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Kindred Spirits"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/kindred_spirits_asher_brown_durand.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Asher Brown Durand",
+        "ano": "1849",
+        "movimento_estilo": "Hudson River school",
+        "colecao_museu": "Crystal Bridges Museum of American Art"
+      }
+    },
+    {
+      "id": "obra_la_grande_odalisque_jean_auguste_dominique_ingres",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "La Grande Odalisque"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/la_grande_odalisque_jean_auguste_dominique_ingres.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Jean-Auguste-Dominique Ingres",
+        "ano": "1810",
+        "movimento_estilo": "-",
+        "colecao_museu": "Department of Paintings of the Louvre"
+      }
+    },
+    {
+      "id": "obra_lady_with_an_ermine_leonardo_da_vinci",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Lady with an Ermine"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/lady_with_an_ermine_leonardo_da_vinci.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Leonardo da Vinci",
+        "ano": "1490",
+        "movimento_estilo": "High Renaissance",
+        "colecao_museu": "Munich Central Collecting Point"
+      }
+    },
+    {
+      "id": "obra_landscape_with_the_fall_of_icarus_pieter_bruegel_the_elder",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Landscape with the Fall of Icarus"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/landscape_with_the_fall_of_icarus_pieter_bruegel_the_elder.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Pieter Bruegel the Elder",
+        "ano": "2000",
+        "movimento_estilo": "Northern Renaissance",
+        "colecao_museu": "Royal Museums of Fine Arts of Belgium"
+      }
+    },
+    {
+      "id": "obra_laocoon_and_his_sons_agesander_of_rhodes",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Laocoon and His Sons"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/laocoon_and_his_sons_agesander_of_rhodes.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Agesander of Rhodes",
+        "ano": "0042",
+        "movimento_estilo": "Hellenistic sculpture",
+        "colecao_museu": "Pio-Clementino museum"
+      }
+    },
+    {
+      "id": "obra_las_hilanderas_diego_velazquez",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Las Hilanderas"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/las_hilanderas_diego_velazquez.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Diego Velazquez",
+        "ano": "1655",
+        "movimento_estilo": "-",
+        "colecao_museu": "Museo del Prado"
+      }
+    },
+    {
+      "id": "obra_las_meninas_diego_velazquez",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Las Meninas"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/las_meninas_diego_velazquez.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Diego Velazquez",
+        "ano": "1656",
+        "movimento_estilo": "Baroque",
+        "colecao_museu": "Museo del Prado"
+      }
+    },
+    {
+      "id": "obra_las_tres_gracias_peter_paul_rubens",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Las Tres Gracias"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/las_tres_gracias_peter_paul_rubens.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Peter Paul Rubens",
+        "ano": "1630",
+        "movimento_estilo": "-",
+        "colecao_museu": "Museo del Prado"
+      }
+    },
+    {
+      "id": "obra_le_dejeuner_sur_l_herbe_edouard_manet",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Le Dejeuner sur l'herbe"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/le_dejeuner_sur_l_herbe_edouard_manet.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Edouard Manet",
+        "ano": "1863",
+        "movimento_estilo": "French Realism",
+        "colecao_museu": "Department of Paintings of the Louvre"
+      }
+    },
+    {
+      "id": "obra_liberty_enlightening_the_world_frederic_auguste_bartholdi",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Liberty Enlightening the World"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/liberty_enlightening_the_world_frederic_auguste_bartholdi.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Frederic Auguste Bartholdi",
+        "ano": "1889",
+        "movimento_estilo": "-",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_liberty_leading_the_people_eugene_delacroix",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Liberty Leading the People"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/liberty_leading_the_people_eugene_delacroix.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Eugene Delacroix",
+        "ano": "1830",
+        "movimento_estilo": "Romanticism",
+        "colecao_museu": "Luxembourg Museum"
+      }
+    },
+    {
+      "id": "obra_luncheon_of_the_boating_party_pierre_auguste_renoir",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Luncheon of the Boating Party"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/luncheon_of_the_boating_party_pierre_auguste_renoir.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Pierre-Auguste Renoir",
+        "ano": "1880",
+        "movimento_estilo": "Impressionism",
+        "colecao_museu": "The Phillips Collection"
+      }
+    },
+    {
+      "id": "obra_madonna_edvard_munch",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Madonna"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/madonna_edvard_munch.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Edvard Munch",
+        "ano": "Desconhecido",
+        "movimento_estilo": "-",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_massacre_of_the_innocents_pieter_bruegel_the_elder",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Massacre of the Innocents"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/massacre_of_the_innocents_pieter_bruegel_the_elder.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Pieter Bruegel the Elder",
+        "ano": "Desconhecido",
+        "movimento_estilo": "-",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_medusa_caravaggio",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Medusa"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/medusa_caravaggio.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Caravaggio",
+        "ano": "Desconhecido",
+        "movimento_estilo": "-",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_melencolia_i_albrecht_durer",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Melencolia I"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/melencolia_i_albrecht_durer.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Albrecht Durer",
+        "ano": "1514",
+        "movimento_estilo": "German Renaissance",
+        "colecao_museu": "Condé Museum"
+      }
+    },
+    {
+      "id": "obra_mona_lisa_leonardo_da_vinci",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Mona Lisa"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/mona_lisa_leonardo_da_vinci.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Leonardo da Vinci",
+        "ano": "1503",
+        "movimento_estilo": "Italian Renaissance",
+        "colecao_museu": "Department of Paintings of the Louvre"
+      }
+    },
+    {
+      "id": "obra_mont_sainte_victoire_paul_cezanne",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Mont Sainte-Victoire"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/mont_sainte_victoire_paul_cezanne.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Paul Cezanne",
+        "ano": "1902",
+        "movimento_estilo": "Post-impressionism",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_mr_and_mrs_andrews_thomas_gainsborough",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Mr and Mrs Andrews"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/mr_and_mrs_andrews_thomas_gainsborough.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Thomas Gainsborough",
+        "ano": "1748",
+        "movimento_estilo": "Rococo",
+        "colecao_museu": "National Gallery"
+      }
+    },
+    {
+      "id": "obra_napoleon_crossing_the_alps_jacques_louis_david",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Napoleon Crossing the Alps"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/napoleon_crossing_the_alps_jacques_louis_david.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Jacques-Louis David",
+        "ano": "1801",
+        "movimento_estilo": "Neoclassicism",
+        "colecao_museu": "Château de Malmaison"
+      }
+    },
+    {
+      "id": "obra_nefertiti_bust_thutmose",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Nefertiti Bust"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/nefertiti_bust_thutmose.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Thutmose",
+        "ano": "1350",
+        "movimento_estilo": "-",
+        "colecao_museu": "Egyptian Museum of Berlin"
+      }
+    },
+    {
+      "id": "obra_netherlandish_proverbs_pieter_bruegel_the_elder",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Netherlandish Proverbs"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/netherlandish_proverbs_pieter_bruegel_the_elder.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Pieter Bruegel the Elder",
+        "ano": "1551",
+        "movimento_estilo": "Northern Renaissance",
+        "colecao_museu": "Gemäldegalerie Berlin"
+      }
+    },
+    {
+      "id": "obra_niagara_frederic_edwin_church",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Niagara"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/niagara_frederic_edwin_church.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Frederic Edwin Church",
+        "ano": "Desconhecido",
+        "movimento_estilo": "-",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_nighthawks_edward_hopper",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Nighthawks"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/nighthawks_edward_hopper.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Edward Hopper",
+        "ano": "1942",
+        "movimento_estilo": "American realism",
+        "colecao_museu": "Art Institute of Chicago"
+      }
+    },
+    {
+      "id": "obra_oath_of_the_horatii_jacques_louis_david",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Oath of the Horatii"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/oath_of_the_horatii_jacques_louis_david.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Jacques-Louis David",
+        "ano": "1784",
+        "movimento_estilo": "Neoclassicism",
+        "colecao_museu": "Department of Paintings of the Louvre"
+      }
+    },
+    {
+      "id": "obra_oedipus_and_the_sphinx_jean_auguste_dominique_ingres",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Oedipus and the Sphinx"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/oedipus_and_the_sphinx_jean_auguste_dominique_ingres.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Jean-Auguste-Dominique Ingres",
+        "ano": "1808",
+        "movimento_estilo": "Neoclassicism",
+        "colecao_museu": "Department of Paintings of the Louvre"
+      }
+    },
+    {
+      "id": "obra_olympia_edouard_manet",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Olympia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/olympia_edouard_manet.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Edouard Manet",
+        "ano": "1859",
+        "movimento_estilo": "-",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_ophelia_john_everett_millais",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Ophelia"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/ophelia_john_everett_millais.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "John Everett Millais",
+        "ano": "Desconhecido",
+        "movimento_estilo": "-",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_pieta_michelangelo",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Pieta"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/pieta_michelangelo.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Michelangelo",
+        "ano": "Desconhecido",
+        "movimento_estilo": "-",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_portrait_of_a_man_in_a_turban_jan_van_eyck",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Portrait of a Man in a Turban"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/portrait_of_a_man_in_a_turban_jan_van_eyck.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Jan van Eyck",
+        "ano": "1433",
+        "movimento_estilo": "Early Netherlandish painting",
+        "colecao_museu": "National Gallery"
+      }
+    },
+    {
+      "id": "obra_portrait_of_a_young_woman_petrus_christus",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Portrait of a Young Woman"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/portrait_of_a_young_woman_petrus_christus.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Petrus Christus",
+        "ano": "Desconhecido",
+        "movimento_estilo": "-",
+        "colecao_museu": "Pinacoteca de São Paulo"
+      }
+    },
+    {
+      "id": "obra_portrait_of_adele_bloch_bauer_i_gustav_klimt",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Portrait of Adele Bloch-Bauer I"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/portrait_of_adele_bloch_bauer_i_gustav_klimt.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Gustav Klimt",
+        "ano": "1907",
+        "movimento_estilo": "Art Nouveau",
+        "colecao_museu": "Neue Galerie"
+      }
+    },
+    {
+      "id": "obra_portrait_of_innocent_x_diego_velazquez",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Portrait of Innocent X"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/portrait_of_innocent_x_diego_velazquez.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Diego Velazquez",
+        "ano": "1700",
+        "movimento_estilo": "Spanish Baroque painting",
+        "colecao_museu": "Galleria Doria Pamphilj"
+      }
+    },
+    {
+      "id": "obra_portrait_of_madame_x_john_singer_sargent",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Portrait of Madame X"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/portrait_of_madame_x_john_singer_sargent.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "John Singer Sargent",
+        "ano": "1884",
+        "movimento_estilo": "French Realism",
+        "colecao_museu": "Metropolitan Museum of Art"
+      }
+    },
+    {
+      "id": "obra_portrait_of_the_duchess_of_alba_francisco_goya",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Portrait of the Duchess of Alba"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/portrait_of_the_duchess_of_alba_francisco_goya.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Francisco Goya",
+        "ano": "1795",
+        "movimento_estilo": "-",
+        "colecao_museu": "Fundación Casa de Alba"
+      }
+    },
+    {
+      "id": "obra_primavera_sandro_botticelli",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Primavera"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/primavera_sandro_botticelli.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Sandro Botticelli",
+        "ano": "1480",
+        "movimento_estilo": "Early Renaissance",
+        "colecao_museu": "Uffizi Gallery"
+      }
+    },
+    {
+      "id": "obra_rain_steam_and_speed_j_m_w_turner",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Rain, Steam and Speed"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/rain_steam_and_speed_j_m_w_turner.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "J. M. W. Turner",
+        "ano": "1843",
+        "movimento_estilo": "Impressionism",
+        "colecao_museu": "National Gallery"
+      }
+    },
+    {
+      "id": "obra_rouen_cathedral_claude_monet",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Rouen Cathedral"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/rouen_cathedral_claude_monet.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Claude Monet",
+        "ano": "1892",
+        "movimento_estilo": "Impressionism",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_sad_inheritance_joaquin_sorolla",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Sad Inheritance"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/sad_inheritance_joaquin_sorolla.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Joaquin Sorolla",
+        "ano": "1898",
+        "movimento_estilo": "-",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_salisbury_cathedral_from_the_meadows_john_constable",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Salisbury Cathedral from the Meadows"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/salisbury_cathedral_from_the_meadows_john_constable.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "John Constable",
+        "ano": "1831",
+        "movimento_estilo": "Impressionism",
+        "colecao_museu": "Tate"
+      }
+    },
+    {
+      "id": "obra_saturn_devouring_his_son_francisco_goya",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Saturn Devouring His Son"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/saturn_devouring_his_son_francisco_goya.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Francisco Goya",
+        "ano": "1819",
+        "movimento_estilo": "Romanticism",
+        "colecao_museu": "Museo del Prado"
+      }
+    },
+    {
+      "id": "obra_self_portrait_as_the_allegory_of_painting_artemisia_gentileschi",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Self-Portrait as the Allegory of Painting"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/self_portrait_as_the_allegory_of_painting_artemisia_gentileschi.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Artemisia Gentileschi",
+        "ano": "1638",
+        "movimento_estilo": "-",
+        "colecao_museu": "Royal Collection"
+      }
+    },
+    {
+      "id": "obra_self_portrait_with_bandaged_ear_vincent_van_gogh",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Self-Portrait with Bandaged Ear"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/self_portrait_with_bandaged_ear_vincent_van_gogh.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Vincent van Gogh",
+        "ano": "1889",
+        "movimento_estilo": "-",
+        "colecao_museu": "Courtauld Gallery"
+      }
+    },
+    {
+      "id": "obra_self_portrait_with_two_circles_rembrandt",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Self-Portrait with Two Circles"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/self_portrait_with_two_circles_rembrandt.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Rembrandt",
+        "ano": "1665",
+        "movimento_estilo": "Dutch Golden Age painting",
+        "colecao_museu": "Kenwood House"
+      }
+    },
+    {
+      "id": "obra_sunflowers_vincent_van_gogh",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Sunflowers"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/sunflowers_vincent_van_gogh.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Vincent van Gogh",
+        "ano": "1888",
+        "movimento_estilo": "Post-impressionism",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_tahitian_women_on_the_beach_paul_gauguin",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Tahitian Women on the Beach"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/tahitian_women_on_the_beach_paul_gauguin.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Paul Gauguin",
+        "ano": "1890",
+        "movimento_estilo": "Post-impressionism",
+        "colecao_museu": "Musée d'Orsay"
+      }
+    },
+    {
+      "id": "obra_the_abbey_in_the_oakwood_caspar_david_friedrich",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Abbey in the Oakwood"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_abbey_in_the_oakwood_caspar_david_friedrich.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Caspar David Friedrich",
+        "ano": "1809",
+        "movimento_estilo": "-",
+        "colecao_museu": "Alte Nationalgalerie"
+      }
+    },
+    {
+      "id": "obra_the_absinthe_drinker_edgar_degas",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Absinthe Drinker"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_absinthe_drinker_edgar_degas.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Edgar Degas",
+        "ano": "1875",
+        "movimento_estilo": "Impressionism",
+        "colecao_museu": "Musée d'Orsay"
+      }
+    },
+    {
+      "id": "obra_the_adoration_of_the_magi_sandro_botticelli",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Adoration of the Magi"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_adoration_of_the_magi_sandro_botticelli.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Sandro Botticelli",
+        "ano": "Desconhecido",
+        "movimento_estilo": "-",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_the_ambassadors_hans_holbein_the_younger",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Ambassadors"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_ambassadors_hans_holbein_the_younger.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Hans Holbein the Younger",
+        "ano": "1533",
+        "movimento_estilo": "Mannerism",
+        "colecao_museu": "National Gallery"
+      }
+    },
+    {
+      "id": "obra_the_anatomy_lesson_of_dr_nicolaes_tulp_rembrandt",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Anatomy Lesson of Dr. Nicolaes Tulp"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_anatomy_lesson_of_dr_nicolaes_tulp_rembrandt.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Rembrandt",
+        "ano": "1632",
+        "movimento_estilo": "Dutch Golden Age painting",
+        "colecao_museu": "Mauritshuis"
+      }
+    },
+    {
+      "id": "obra_the_anatomy_lesson_rembrandt",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Anatomy Lesson"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_anatomy_lesson_rembrandt.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Rembrandt",
+        "ano": "1632",
+        "movimento_estilo": "Dutch Golden Age painting",
+        "colecao_museu": "Mauritshuis"
+      }
+    },
+    {
+      "id": "obra_the_angelus_jean_francois_millet",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Angelus"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_angelus_jean_francois_millet.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Jean-Francois Millet",
+        "ano": "1858",
+        "movimento_estilo": "-",
+        "colecao_museu": "Musée d'Orsay"
+      }
+    },
+    {
+      "id": "obra_the_apotheosis_of_homer_jean_auguste_dominique_ingres",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Apotheosis of Homer"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_apotheosis_of_homer_jean_auguste_dominique_ingres.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Jean-Auguste-Dominique Ingres",
+        "ano": "1827",
+        "movimento_estilo": "Neoclassicism",
+        "colecao_museu": "Department of Paintings of the Louvre"
+      }
+    },
+    {
+      "id": "obra_the_arnolfini_portrait_jan_van_eyck",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Arnolfini Portrait"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_arnolfini_portrait_jan_van_eyck.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Jan van Eyck",
+        "ano": "1434",
+        "movimento_estilo": "Early Netherlandish painting",
+        "colecao_museu": "National Gallery"
+      }
+    },
+    {
+      "id": "obra_the_astronomer_johannes_vermeer",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Astronomer"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_astronomer_johannes_vermeer.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Johannes Vermeer",
+        "ano": "1664",
+        "movimento_estilo": "Baroque",
+        "colecao_museu": "Department of Paintings of the Louvre"
+      }
+    },
+    {
+      "id": "obra_the_baptism_of_christ_piero_della_francesca",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Baptism of Christ"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_baptism_of_christ_piero_della_francesca.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Piero della Francesca",
+        "ano": "1448",
+        "movimento_estilo": "Early Renaissance",
+        "colecao_museu": "National Gallery"
+      }
+    },
+    {
+      "id": "obra_the_battle_of_san_romano_paolo_uccello",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Battle of San Romano"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_battle_of_san_romano_paolo_uccello.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Paolo Uccello",
+        "ano": "1438",
+        "movimento_estilo": "Early Renaissance",
+        "colecao_museu": "National Gallery"
+      }
+    },
+    {
+      "id": "obra_the_bedroom_vincent_van_gogh",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Bedroom"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_bedroom_vincent_van_gogh.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Vincent van Gogh",
+        "ano": "1910",
+        "movimento_estilo": "-",
+        "colecao_museu": "Museo Nacional de Arte"
+      }
+    },
+    {
+      "id": "obra_the_birth_of_venus_sandro_botticelli",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Birth of Venus"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_birth_of_venus_sandro_botticelli.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Sandro Botticelli",
+        "ano": "1480",
+        "movimento_estilo": "Early Renaissance",
+        "colecao_museu": "Uffizi Gallery"
+      }
+    },
+    {
+      "id": "obra_the_blue_boy_thomas_gainsborough",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Blue Boy"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_blue_boy_thomas_gainsborough.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Thomas Gainsborough",
+        "ano": "1770",
+        "movimento_estilo": "Romanticism",
+        "colecao_museu": "The Huntington Library, Art Museum, and Botanical Gardens"
+      }
+    },
+    {
+      "id": "obra_the_boulevard_montmartre_at_night_camille_pissarro",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Boulevard Montmartre at Night"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_boulevard_montmartre_at_night_camille_pissarro.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Camille Pissarro",
+        "ano": "1897",
+        "movimento_estilo": "-",
+        "colecao_museu": "National Gallery"
+      }
+    },
+    {
+      "id": "obra_the_burial_of_the_count_of_orgaz_el_greco",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Burial of the Count of Orgaz"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_burial_of_the_count_of_orgaz_el_greco.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "El Greco",
+        "ano": "1586",
+        "movimento_estilo": "Spanish Golden Age",
+        "colecao_museu": "Church of Santo Tomé"
+      }
+    },
+    {
+      "id": "obra_the_calling_of_saint_matthew_caravaggio",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Calling of Saint Matthew"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_calling_of_saint_matthew_caravaggio.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Caravaggio",
+        "ano": "1609",
+        "movimento_estilo": "-",
+        "colecao_museu": "San Luigi dei Francesi"
+      }
+    },
+    {
+      "id": "obra_the_card_players_paul_cezanne",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Card Players"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_card_players_paul_cezanne.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Paul Cezanne",
+        "ano": "1893",
+        "movimento_estilo": "-",
+        "colecao_museu": "Courtauld Institute of Art"
+      }
+    },
+    {
+      "id": "obra_the_colossus_francisco_goya",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Colossus"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_colossus_francisco_goya.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Francisco Goya",
+        "ano": "1808",
+        "movimento_estilo": "Romanticism",
+        "colecao_museu": "Museo del Prado"
+      }
+    },
+    {
+      "id": "obra_the_conversion_of_saint_paul_caravaggio",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Conversion of Saint Paul"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_conversion_of_saint_paul_caravaggio.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Caravaggio",
+        "ano": "1600",
+        "movimento_estilo": "Baroque",
+        "colecao_museu": "Santa Maria del Popolo"
+      }
+    },
+    {
+      "id": "obra_the_cornfield_john_constable",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Cornfield"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_cornfield_john_constable.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "John Constable",
+        "ano": "1826",
+        "movimento_estilo": "-",
+        "colecao_museu": "National Gallery"
+      }
+    },
+    {
+      "id": "obra_the_course_of_empire_thomas_cole",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Course of Empire"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_course_of_empire_thomas_cole.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Thomas Cole",
+        "ano": "1833",
+        "movimento_estilo": "Hudson River school",
+        "colecao_museu": "New York Historical"
+      }
+    },
+    {
+      "id": "obra_the_cradle_berthe_morisot",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Cradle"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_cradle_berthe_morisot.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Berthe Morisot",
+        "ano": "1872",
+        "movimento_estilo": "Impressionism",
+        "colecao_museu": "Musée d'Orsay"
+      }
+    },
+    {
+      "id": "obra_the_creation_of_adam_michelangelo",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Creation of Adam"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_creation_of_adam_michelangelo.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Michelangelo",
+        "ano": "1511",
+        "movimento_estilo": "High Renaissance",
+        "colecao_museu": "Vatican Museums"
+      }
+    },
+    {
+      "id": "obra_the_dance_class_edgar_degas",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Dance Class"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_dance_class_edgar_degas.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Edgar Degas",
+        "ano": "1874",
+        "movimento_estilo": "Impressionism",
+        "colecao_museu": "Metropolitan Museum of Art"
+      }
+    },
+    {
+      "id": "obra_the_death_of_general_wolfe_benjamin_west",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Death of General Wolfe"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_death_of_general_wolfe_benjamin_west.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Benjamin West",
+        "ano": "1770",
+        "movimento_estilo": "Neoclassical painting",
+        "colecao_museu": "National Gallery of Canada"
+      }
+    },
+    {
+      "id": "obra_the_death_of_marat_jacques_louis_david",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Death of Marat"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_death_of_marat_jacques_louis_david.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Jacques-Louis David",
+        "ano": "1793",
+        "movimento_estilo": "Neoclassical painting",
+        "colecao_museu": "Royal Museums of Fine Arts of Belgium"
+      }
+    },
+    {
+      "id": "obra_the_death_of_sardanapalus_eugene_delacroix",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Death of Sardanapalus"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_death_of_sardanapalus_eugene_delacroix.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Eugene Delacroix",
+        "ano": "1827",
+        "movimento_estilo": "Romanticism",
+        "colecao_museu": "Department of Paintings of the Louvre"
+      }
+    },
+    {
+      "id": "obra_the_descent_from_the_cross_peter_paul_rubens",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Descent from the Cross"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_descent_from_the_cross_peter_paul_rubens.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Peter Paul Rubens",
+        "ano": "1611",
+        "movimento_estilo": "-",
+        "colecao_museu": "Onze-Lieve-Vrouwekathedraal"
+      }
+    },
+    {
+      "id": "obra_the_dream_henri_rousseau",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Dream"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_dream_henri_rousseau.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Henri Rousseau",
+        "ano": "Desconhecido",
+        "movimento_estilo": "-",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_the_elevation_of_the_cross_peter_paul_rubens",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Elevation of the Cross"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_elevation_of_the_cross_peter_paul_rubens.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Peter Paul Rubens",
+        "ano": "1609",
+        "movimento_estilo": "Baroque",
+        "colecao_museu": "Onze-Lieve-Vrouwekathedraal"
+      }
+    },
+    {
+      "id": "obra_the_fall_of_icarus_pieter_bruegel_the_elder",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Fall of Icarus"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_fall_of_icarus_pieter_bruegel_the_elder.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Pieter Bruegel the Elder",
+        "ano": "1635",
+        "movimento_estilo": "-",
+        "colecao_museu": "Museo del Prado"
+      }
+    },
+    {
+      "id": "obra_the_fighting_temeraire_j_m_w_turner",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Fighting Temeraire"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_fighting_temeraire_j_m_w_turner.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "J. M. W. Turner",
+        "ano": "1839",
+        "movimento_estilo": "Romanticism",
+        "colecao_museu": "National Gallery"
+      }
+    },
+    {
+      "id": "obra_the_flagellation_of_christ_piero_della_francesca",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Flagellation of Christ"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_flagellation_of_christ_piero_della_francesca.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Piero della Francesca",
+        "ano": "1459",
+        "movimento_estilo": "Early Renaissance",
+        "colecao_museu": "Galleria Nazionale delle Marche"
+      }
+    },
+    {
+      "id": "obra_the_garden_of_earthly_delights_hieronymus_bosch",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Garden of Earthly Delights"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_garden_of_earthly_delights_hieronymus_bosch.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Hieronymus Bosch",
+        "ano": "1490",
+        "movimento_estilo": "Early Netherlandish painting",
+        "colecao_museu": "Museo del Prado"
+      }
+    },
+    {
+      "id": "obra_the_geographer_johannes_vermeer",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Geographer"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_geographer_johannes_vermeer.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Johannes Vermeer",
+        "ano": "1668",
+        "movimento_estilo": "Dutch Golden Age painting",
+        "colecao_museu": "Städel Museum"
+      }
+    },
+    {
+      "id": "obra_the_gleaners_jean_francois_millet",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Gleaners"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_gleaners_jean_francois_millet.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Jean-Francois Millet",
+        "ano": "1857",
+        "movimento_estilo": "French Realism",
+        "colecao_museu": "Musée d'Orsay"
+      }
+    },
+    {
+      "id": "obra_the_great_wave_off_kanagawa_katsushika_hokusai",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Great Wave off Kanagawa"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_great_wave_off_kanagawa_katsushika_hokusai.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Katsushika Hokusai",
+        "ano": "1900",
+        "movimento_estilo": "-",
+        "colecao_museu": "Tokyo National Museum"
+      }
+    },
+    {
+      "id": "obra_the_hay_wain_john_constable",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Hay Wain"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_hay_wain_john_constable.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "John Constable",
+        "ano": "1821",
+        "movimento_estilo": "Romanticism",
+        "colecao_museu": "National Gallery"
+      }
+    },
+    {
+      "id": "obra_the_heart_of_the_andes_frederic_edwin_church",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Heart of the Andes"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_heart_of_the_andes_frederic_edwin_church.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Frederic Edwin Church",
+        "ano": "1859",
+        "movimento_estilo": "-",
+        "colecao_museu": "Metropolitan Museum of Art"
+      }
+    },
+    {
+      "id": "obra_the_kiss_auguste_rodin",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Kiss"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_kiss_auguste_rodin.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Auguste Rodin",
+        "ano": "1907",
+        "movimento_estilo": "Symbolism",
+        "colecao_museu": "Belvedere"
+      }
+    },
+    {
+      "id": "obra_the_kiss_gustav_klimt",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Kiss"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_kiss_gustav_klimt.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Gustav Klimt",
+        "ano": "1907",
+        "movimento_estilo": "Symbolism",
+        "colecao_museu": "Belvedere"
+      }
+    },
+    {
+      "id": "obra_the_lady_of_shalott_john_william_waterhouse",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Lady of Shalott"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_lady_of_shalott_john_william_waterhouse.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "John William Waterhouse",
+        "ano": "1888",
+        "movimento_estilo": "Pre-Raphaelite Brotherhood",
+        "colecao_museu": "Tate"
+      }
+    },
+    {
+      "id": "obra_the_last_judgment_michelangelo",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Last Judgment"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_last_judgment_michelangelo.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Michelangelo",
+        "ano": "1600",
+        "movimento_estilo": "Italian Renaissance",
+        "colecao_museu": "Vatican Museums"
+      }
+    },
+    {
+      "id": "obra_the_last_supper_leonardo_da_vinci",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Last Supper"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_last_supper_leonardo_da_vinci.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Leonardo da Vinci",
+        "ano": "1490",
+        "movimento_estilo": "Renaissance",
+        "colecao_museu": "Santa Maria delle Grazie"
+      }
+    },
+    {
+      "id": "obra_the_laundress_honore_daumier",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Laundress"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_laundress_honore_daumier.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Honore Daumier",
+        "ano": "1863",
+        "movimento_estilo": "-",
+        "colecao_museu": "Metropolitan Museum of Art"
+      }
+    },
+    {
+      "id": "obra_the_massacre_of_the_innocents_peter_paul_rubens",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Massacre of the Innocents"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_massacre_of_the_innocents_peter_paul_rubens.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Peter Paul Rubens",
+        "ano": "1566",
+        "movimento_estilo": "Northern Renaissance",
+        "colecao_museu": "Royal Collection"
+      }
+    },
+    {
+      "id": "obra_the_milkmaid_johannes_vermeer",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Milkmaid"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_milkmaid_johannes_vermeer.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Johannes Vermeer",
+        "ano": "1660",
+        "movimento_estilo": "Baroque",
+        "colecao_museu": "Rijksmuseum"
+      }
+    },
+    {
+      "id": "obra_the_money_changer_and_his_wife_quentin_matsys",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Money Changer and His Wife"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_money_changer_and_his_wife_quentin_matsys.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Quentin Matsys",
+        "ano": "Desconhecido",
+        "movimento_estilo": "-",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_the_monk_by_the_sea_caspar_david_friedrich",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Monk by the Sea"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_monk_by_the_sea_caspar_david_friedrich.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Caspar David Friedrich",
+        "ano": "1808",
+        "movimento_estilo": "German Romanticism",
+        "colecao_museu": "Alte Nationalgalerie"
+      }
+    },
+    {
+      "id": "obra_the_naked_maja_francisco_goya",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Naked Maja"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_naked_maja_francisco_goya.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Francisco Goya",
+        "ano": "1800",
+        "movimento_estilo": "Romanticism",
+        "colecao_museu": "Museo del Prado"
+      }
+    },
+    {
+      "id": "obra_the_night_watch_rembrandt",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Night Watch"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_night_watch_rembrandt.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Rembrandt",
+        "ano": "1642",
+        "movimento_estilo": "Dutch Golden Age painting",
+        "colecao_museu": "Rijksmuseum"
+      }
+    },
+    {
+      "id": "obra_the_ninth_wave_ivan_aivazovsky",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Ninth Wave"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_ninth_wave_ivan_aivazovsky.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Ivan Aivazovsky",
+        "ano": "1850",
+        "movimento_estilo": "-",
+        "colecao_museu": "Russian Museum"
+      }
+    },
+    {
+      "id": "obra_the_oxbow_thomas_cole",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Oxbow"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_oxbow_thomas_cole.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Thomas Cole",
+        "ano": "1836",
+        "movimento_estilo": "Hudson River school",
+        "colecao_museu": "Metropolitan Museum of Art"
+      }
+    },
+    {
+      "id": "obra_the_peasant_wedding_pieter_bruegel_the_elder",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Peasant Wedding"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_peasant_wedding_pieter_bruegel_the_elder.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Pieter Bruegel the Elder",
+        "ano": "1567",
+        "movimento_estilo": "Northern Renaissance",
+        "colecao_museu": "Kunsthistorisches Museum"
+      }
+    },
+    {
+      "id": "obra_the_potato_eaters_vincent_van_gogh",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Potato Eaters"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_potato_eaters_vincent_van_gogh.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Vincent van Gogh",
+        "ano": "1885",
+        "movimento_estilo": "Post-impressionism",
+        "colecao_museu": "Van Gogh Museum"
+      }
+    },
+    {
+      "id": "obra_the_raft_of_the_medusa_theodore_gericault",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Raft of the Medusa"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_raft_of_the_medusa_theodore_gericault.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Theodore Gericault",
+        "ano": "1819",
+        "movimento_estilo": "Romanticism",
+        "colecao_museu": "Department of Paintings of the Louvre"
+      }
+    },
+    {
+      "id": "obra_the_school_of_athens_raphael",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The School of Athens"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_school_of_athens_raphael.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Raphael",
+        "ano": "1512",
+        "movimento_estilo": "High Renaissance",
+        "colecao_museu": "Vatican Museums"
+      }
+    },
+    {
+      "id": "obra_the_scream_edvard_munch",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Scream"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_scream_edvard_munch.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Edvard Munch",
+        "ano": "1893",
+        "movimento_estilo": "Expressionism",
+        "colecao_museu": "National Museum of Art, Architecture and Design"
+      }
+    },
+    {
+      "id": "obra_the_sistine_madonna_raphael",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Sistine Madonna"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_sistine_madonna_raphael.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Raphael",
+        "ano": "1512",
+        "movimento_estilo": "High Renaissance",
+        "colecao_museu": "Staatliche Kunstsammlungen Dresden"
+      }
+    },
+    {
+      "id": "obra_the_slave_ship_j_m_w_turner",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Slave Ship"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_slave_ship_j_m_w_turner.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "J. M. W. Turner",
+        "ano": "1840",
+        "movimento_estilo": "Romanticism",
+        "colecao_museu": "Museum of Fine Arts Boston"
+      }
+    },
+    {
+      "id": "obra_the_sleep_of_reason_produces_monsters_francisco_goya",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Sleep of Reason Produces Monsters"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_sleep_of_reason_produces_monsters_francisco_goya.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Francisco Goya",
+        "ano": "1799",
+        "movimento_estilo": "Romanticism",
+        "colecao_museu": "Biblioteca Nacional de España"
+      }
+    },
+    {
+      "id": "obra_the_sleeping_gypsy_henri_rousseau",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Sleeping Gypsy"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_sleeping_gypsy_henri_rousseau.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Henri Rousseau",
+        "ano": "1897",
+        "movimento_estilo": "naïve art",
+        "colecao_museu": "Museum of Modern Art"
+      }
+    },
+    {
+      "id": "obra_the_starry_night_vincent_van_gogh",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Starry Night"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_starry_night_vincent_van_gogh.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Vincent van Gogh",
+        "ano": "1889",
+        "movimento_estilo": "Post-impressionism",
+        "colecao_museu": "Museum of Modern Art"
+      }
+    },
+    {
+      "id": "obra_the_storm_on_the_sea_of_galilee_rembrandt",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Storm on the Sea of Galilee"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_storm_on_the_sea_of_galilee_rembrandt.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Rembrandt",
+        "ano": "1633",
+        "movimento_estilo": "Dutch Golden Age painting",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_the_surrender_of_breda_diego_velazquez",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Surrender of Breda"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_surrender_of_breda_diego_velazquez.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Diego Velazquez",
+        "ano": "1635",
+        "movimento_estilo": "Baroque",
+        "colecao_museu": "Museo del Prado"
+      }
+    },
+    {
+      "id": "obra_the_swing_jean_honore_fragonard",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Swing"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_swing_jean_honore_fragonard.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Jean-Honore Fragonard",
+        "ano": "1767",
+        "movimento_estilo": "Rococo",
+        "colecao_museu": "Wallace Collection"
+      }
+    },
+    {
+      "id": "obra_the_thinker_auguste_rodin",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Thinker"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_thinker_auguste_rodin.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Auguste Rodin",
+        "ano": "1880",
+        "movimento_estilo": "-",
+        "colecao_museu": "Norton Simon Museum"
+      }
+    },
+    {
+      "id": "obra_the_third_class_carriage_honore_daumier",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Third-Class Carriage"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_third_class_carriage_honore_daumier.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Honore Daumier",
+        "ano": "1868",
+        "movimento_estilo": "French Realism",
+        "colecao_museu": "Metropolitan Museum of Art"
+      }
+    },
+    {
+      "id": "obra_the_third_of_may_1808_francisco_goya",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Third of May 1808"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_third_of_may_1808_francisco_goya.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Francisco Goya",
+        "ano": "1814",
+        "movimento_estilo": "Romanticism",
+        "colecao_museu": "Museo del Prado"
+      }
+    },
+    {
+      "id": "obra_the_tower_of_babel_pieter_bruegel_the_elder",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Tower of Babel"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_tower_of_babel_pieter_bruegel_the_elder.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Pieter Bruegel the Elder",
+        "ano": "1563",
+        "movimento_estilo": "Northern Renaissance",
+        "colecao_museu": "Kunsthistorisches Museum"
+      }
+    },
+    {
+      "id": "obra_the_triumph_of_death_pieter_bruegel_the_elder",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Triumph of Death"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_triumph_of_death_pieter_bruegel_the_elder.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Pieter Bruegel the Elder",
+        "ano": "1560",
+        "movimento_estilo": "Early Netherlandish painting",
+        "colecao_museu": "Museo del Prado"
+      }
+    },
+    {
+      "id": "obra_the_turkish_bath_jean_auguste_dominique_ingres",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "The Turkish Bath"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/the_turkish_bath_jean_auguste_dominique_ingres.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Jean-Auguste-Dominique Ingres",
+        "ano": "1862",
+        "movimento_estilo": "Orientalism",
+        "colecao_museu": "Department of Paintings of the Louvre"
+      }
+    },
+    {
+      "id": "obra_transfiguration_raphael",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Transfiguration"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/transfiguration_raphael.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Raphael",
+        "ano": "1518",
+        "movimento_estilo": "Italian Renaissance painting",
+        "colecao_museu": "Pinacoteca Vaticana"
+      }
+    },
+    {
+      "id": "obra_venus_de_milo_alexandros_of_antioch",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Venus de Milo"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/venus_de_milo_alexandros_of_antioch.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Alexandros of Antioch",
+        "ano": "0140",
+        "movimento_estilo": "Hellenistic sculpture",
+        "colecao_museu": "Department of Greek, Etruscan, and Roman Antiquities of the Louvre"
+      }
+    },
+    {
+      "id": "obra_venus_of_urbino_titian",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Venus of Urbino"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/venus_of_urbino_titian.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Titian",
+        "ano": "1538",
+        "movimento_estilo": "Venetian school",
+        "colecao_museu": "Uffizi Gallery"
+      }
+    },
+    {
+      "id": "obra_view_of_delft_johannes_vermeer",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "View of Delft"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/view_of_delft_johannes_vermeer.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Johannes Vermeer",
+        "ano": "1661",
+        "movimento_estilo": "Dutch Golden Age painting",
+        "colecao_museu": "Mauritshuis"
+      }
+    },
+    {
+      "id": "obra_vitruvian_man_leonardo_da_vinci",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Vitruvian Man"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/vitruvian_man_leonardo_da_vinci.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Leonardo da Vinci",
+        "ano": "1490",
+        "movimento_estilo": "Italian Renaissance",
+        "colecao_museu": "Gallerie dell'Accademia"
+      }
+    },
+    {
+      "id": "obra_wanderer_above_the_sea_of_fog_caspar_david_friedrich",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Wanderer above the Sea of Fog"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/wanderer_above_the_sea_of_fog_caspar_david_friedrich.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Caspar David Friedrich",
+        "ano": "1818",
+        "movimento_estilo": "-",
+        "colecao_museu": "Hamburger Kunsthalle"
+      }
+    },
+    {
+      "id": "obra_washington_crossing_the_delaware_emanuel_leutze",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Washington Crossing the Delaware"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/washington_crossing_the_delaware_emanuel_leutze.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Emanuel Leutze",
+        "ano": "1851",
+        "movimento_estilo": "-",
+        "colecao_museu": "Metropolitan Museum of Art"
+      }
+    },
+    {
+      "id": "obra_water_lilies_claude_monet",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Water Lilies"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/water_lilies_claude_monet.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Claude Monet",
+        "ano": "1914",
+        "movimento_estilo": "Impressionism",
+        "colecao_museu": "-"
+      }
+    },
+    {
+      "id": "obra_wheatfield_with_crows_vincent_van_gogh",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Wheatfield with Crows"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/wheatfield_with_crows_vincent_van_gogh.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Vincent van Gogh",
+        "ano": "1890",
+        "movimento_estilo": "Impressionism",
+        "colecao_museu": "Van Gogh Museum"
+      }
+    },
+    {
+      "id": "obra_where_do_we_come_from_what_are_we_where_are_we_going_paul_gauguin",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Where Do We Come From? What Are We? Where Are We Going?"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/where_do_we_come_from_what_are_we_where_are_we_going_paul_gauguin.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Paul Gauguin",
+        "ano": "1897",
+        "movimento_estilo": "Post-impressionism",
+        "colecao_museu": "Museum of Fine Arts Boston"
+      }
+    },
+    {
+      "id": "obra_whistler_s_mother_james_mcneill_whistler",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Whistler's Mother"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/whistler_s_mother_james_mcneill_whistler.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "James McNeill Whistler",
+        "ano": "1871",
+        "movimento_estilo": "Tonalism",
+        "colecao_museu": "Musée d'Orsay"
+      }
+    },
+    {
+      "id": "obra_winged_victory_of_samothrace_unknown",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Winged Victory of Samothrace"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/winged_victory_of_samothrace_unknown.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "unknown",
+        "ano": "0175",
+        "movimento_estilo": "Hellenistic sculpture",
+        "colecao_museu": "Department of Greek, Etruscan, and Roman Antiquities of the Louvre"
+      }
+    },
+    {
+      "id": "obra_woman_with_a_parasol_claude_monet",
+      "carta_a": {
+        "tipo": "texto",
+        "valor": "Woman with a Parasol"
+      },
+      "carta_b": {
+        "tipo": "imagem",
+        "valor": "obras/woman_with_a_parasol_claude_monet.jpg"
+      },
+      "ficha_tecnica": {
+        "artista": "Claude Monet",
+        "ano": "1886",
+        "movimento_estilo": "Impressionism",
+        "colecao_museu": "-"
+      }
+    }
+  ]
+}
